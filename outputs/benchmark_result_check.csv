@@ -1,0 +1,4 @@
+aggregation,groups_pandas,groups_spark,max_abs_diff_delay_rate,max_abs_diff_avg_delay
+by Reporting_Airline,15,15,0.0,0.0
+by Origin,249,249,0.0,0.0
+by DayOfWeek,7,7,0.0,0.0

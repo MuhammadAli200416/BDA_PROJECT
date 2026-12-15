@@ -1,0 +1,4 @@
+DistanceBand,flights,pct_delayed,avg_arr_delay
+Short (<500 mi),1590,22.0,10.2
+Medium (500-1499 mi),2600,23.2,10.8
+Long (1500+ mi),600,22.2,3.8

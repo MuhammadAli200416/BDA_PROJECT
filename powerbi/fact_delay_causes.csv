@@ -1,0 +1,1800 @@
+FlightKey,Cause,DelayMinutes
+3,Carrier,29.0
+3,National Air System,8.0
+5,Late-arriving aircraft,150.0
+8,Carrier,135.0
+9,Late-arriving aircraft,18.0
+11,Carrier,23.0
+11,National Air System,4.0
+12,Late-arriving aircraft,25.0
+14,Late-arriving aircraft,119.0
+21,Carrier,35.0
+22,National Air System,23.0
+24,Late-arriving aircraft,17.0
+36,Carrier,15.0
+36,Late-arriving aircraft,27.0
+62,Weather,9.0
+62,National Air System,8.0
+64,Weather,66.0
+64,National Air System,19.0
+72,Late-arriving aircraft,98.0
+74,National Air System,35.0
+78,Carrier,19.0
+78,National Air System,6.0
+79,Weather,3.0
+79,National Air System,22.0
+80,Carrier,44.0
+80,National Air System,10.0
+80,Late-arriving aircraft,106.0
+86,Carrier,10.0
+86,National Air System,9.0
+86,Late-arriving aircraft,14.0
+87,Carrier,3.0
+87,Late-arriving aircraft,46.0
+89,Carrier,3.0
+89,Late-arriving aircraft,78.0
+90,Carrier,11.0
+90,Late-arriving aircraft,12.0
+92,Carrier,13.0
+92,National Air System,13.0
+92,Late-arriving aircraft,29.0
+102,Carrier,41.0
+104,Late-arriving aircraft,18.0
+115,Carrier,69.0
+115,Late-arriving aircraft,23.0
+117,Carrier,1.0
+117,Late-arriving aircraft,17.0
+139,Carrier,213.0
+139,Late-arriving aircraft,9.0
+163,Carrier,46.0
+163,National Air System,13.0
+172,National Air System,37.0
+174,Carrier,26.0
+177,Late-arriving aircraft,48.0
+181,Carrier,13.0
+181,National Air System,6.0
+184,Carrier,45.0
+184,National Air System,82.0
+184,Late-arriving aircraft,17.0
+187,National Air System,125.0
+194,Weather,182.0
+194,National Air System,54.0
+194,Late-arriving aircraft,2.0
+200,Late-arriving aircraft,91.0
+202,Weather,2.0
+202,Late-arriving aircraft,22.0
+207,Carrier,35.0
+207,Late-arriving aircraft,17.0
+211,Carrier,6.0
+211,National Air System,18.0
+215,Carrier,31.0
+215,National Air System,14.0
+229,Carrier,26.0
+229,National Air System,16.0
+252,Carrier,91.0
+252,National Air System,1.0
+264,National Air System,37.0
+272,National Air System,24.0
+276,Late-arriving aircraft,33.0
+279,Carrier,80.0
+279,National Air System,18.0
+279,Late-arriving aircraft,20.0
+281,Carrier,4.0
+281,National Air System,10.0
+281,Late-arriving aircraft,12.0
+286,Late-arriving aircraft,102.0
+289,National Air System,31.0
+291,Carrier,15.0
+291,Late-arriving aircraft,31.0
+293,National Air System,26.0
+297,National Air System,20.0
+304,Carrier,1.0
+304,Late-arriving aircraft,56.0
+305,Carrier,26.0
+305,Late-arriving aircraft,9.0
+306,Late-arriving aircraft,321.0
+309,National Air System,16.0
+320,Weather,23.0
+326,Late-arriving aircraft,86.0
+327,Carrier,19.0
+327,Late-arriving aircraft,52.0
+328,Weather,39.0
+328,National Air System,12.0
+330,Carrier,24.0
+330,National Air System,15.0
+331,Late-arriving aircraft,21.0
+332,National Air System,59.0
+334,Carrier,23.0
+334,Late-arriving aircraft,7.0
+341,National Air System,39.0
+342,National Air System,20.0
+343,Carrier,11.0
+343,National Air System,4.0
+346,National Air System,43.0
+346,Late-arriving aircraft,16.0
+356,Carrier,1.0
+356,Weather,14.0
+356,Late-arriving aircraft,3.0
+357,Carrier,4.0
+357,National Air System,1.0
+357,Late-arriving aircraft,76.0
+359,Carrier,8.0
+359,Late-arriving aircraft,9.0
+362,National Air System,16.0
+367,National Air System,17.0
+371,National Air System,15.0
+372,Carrier,17.0
+372,National Air System,25.0
+373,National Air System,6.0
+373,Late-arriving aircraft,96.0
+374,National Air System,1.0
+374,Late-arriving aircraft,18.0
+377,Weather,15.0
+377,National Air System,74.0
+378,National Air System,15.0
+379,National Air System,19.0
+382,Carrier,128.0
+382,National Air System,5.0
+390,Weather,31.0
+390,National Air System,124.0
+390,Late-arriving aircraft,150.0
+396,Carrier,39.0
+396,National Air System,6.0
+405,Carrier,181.0
+405,National Air System,22.0
+405,Late-arriving aircraft,85.0
+406,National Air System,52.0
+410,National Air System,21.0
+416,Carrier,19.0
+416,National Air System,5.0
+426,National Air System,47.0
+432,National Air System,16.0
+433,National Air System,64.0
+435,National Air System,16.0
+437,Carrier,10.0
+437,National Air System,5.0
+445,National Air System,16.0
+447,National Air System,15.0
+448,National Air System,38.0
+451,Carrier,30.0
+454,Carrier,57.0
+469,Carrier,45.0
+469,National Air System,1.0
+470,Carrier,151.0
+470,National Air System,4.0
+470,Late-arriving aircraft,3.0
+477,Late-arriving aircraft,20.0
+480,National Air System,4.0
+480,Late-arriving aircraft,12.0
+483,Carrier,22.0
+484,Carrier,11.0
+484,Late-arriving aircraft,132.0
+497,Carrier,4.0
+497,Late-arriving aircraft,72.0
+498,Carrier,29.0
+498,National Air System,13.0
+498,Late-arriving aircraft,87.0
+500,Carrier,24.0
+500,National Air System,1.0
+509,Carrier,44.0
+509,Late-arriving aircraft,12.0
+510,Carrier,21.0
+510,Late-arriving aircraft,10.0
+531,National Air System,54.0
+533,Weather,71.0
+533,National Air System,12.0
+533,Late-arriving aircraft,13.0
+541,National Air System,5.0
+541,Late-arriving aircraft,28.0
+545,National Air System,23.0
+558,Late-arriving aircraft,157.0
+563,Carrier,35.0
+564,Carrier,274.0
+566,National Air System,26.0
+573,National Air System,21.0
+580,Carrier,15.0
+580,National Air System,1.0
+580,Late-arriving aircraft,24.0
+583,Carrier,7.0
+583,Late-arriving aircraft,29.0
+589,National Air System,20.0
+591,Weather,6.0
+591,National Air System,96.0
+591,Late-arriving aircraft,31.0
+594,National Air System,22.0
+608,National Air System,6.0
+608,Late-arriving aircraft,84.0
+618,National Air System,1.0
+618,Late-arriving aircraft,69.0
+621,Carrier,39.0
+621,National Air System,10.0
+623,Carrier,4.0
+623,Late-arriving aircraft,1175.0
+629,Late-arriving aircraft,45.0
+630,Carrier,22.0
+630,National Air System,8.0
+631,Late-arriving aircraft,16.0
+638,National Air System,40.0
+642,National Air System,4.0
+642,Late-arriving aircraft,106.0
+646,National Air System,31.0
+655,Carrier,14.0
+655,Late-arriving aircraft,6.0
+656,Carrier,15.0
+656,National Air System,7.0
+656,Late-arriving aircraft,41.0
+657,Carrier,16.0
+657,National Air System,18.0
+657,Late-arriving aircraft,5.0
+659,Carrier,16.0
+659,Late-arriving aircraft,20.0
+663,Carrier,598.0
+663,Late-arriving aircraft,299.0
+664,Carrier,12.0
+664,National Air System,5.0
+665,Carrier,16.0
+665,National Air System,4.0
+670,Carrier,34.0
+674,Carrier,27.0
+674,National Air System,38.0
+676,Carrier,9.0
+676,National Air System,18.0
+680,National Air System,18.0
+685,National Air System,33.0
+686,Carrier,12.0
+686,Late-arriving aircraft,54.0
+691,Carrier,9.0
+691,National Air System,1.0
+691,Late-arriving aircraft,23.0
+695,Carrier,5.0
+695,National Air System,34.0
+695,Late-arriving aircraft,138.0
+697,National Air System,17.0
+697,Late-arriving aircraft,309.0
+700,National Air System,1.0
+700,Late-arriving aircraft,35.0
+702,National Air System,23.0
+708,Carrier,34.0
+708,Late-arriving aircraft,17.0
+718,Carrier,10.0
+718,Late-arriving aircraft,26.0
+723,Carrier,1.0
+723,Late-arriving aircraft,58.0
+727,National Air System,22.0
+732,Carrier,165.0
+736,Carrier,10.0
+736,National Air System,16.0
+736,Late-arriving aircraft,3.0
+742,Carrier,30.0
+747,Carrier,18.0
+752,Carrier,26.0
+754,Carrier,25.0
+754,National Air System,20.0
+756,National Air System,21.0
+761,National Air System,19.0
+764,National Air System,37.0
+769,Carrier,7.0
+769,National Air System,2.0
+769,Late-arriving aircraft,13.0
+770,Carrier,56.0
+770,Late-arriving aircraft,19.0
+771,National Air System,7.0
+771,Late-arriving aircraft,177.0
+775,Weather,22.0
+775,Late-arriving aircraft,95.0
+776,Carrier,61.0
+776,National Air System,2.0
+776,Late-arriving aircraft,7.0
+780,Carrier,13.0
+780,National Air System,13.0
+780,Late-arriving aircraft,3.0
+781,Carrier,23.0
+785,National Air System,18.0
+807,Carrier,44.0
+809,Weather,31.0
+809,National Air System,20.0
+814,Weather,95.0
+814,National Air System,64.0
+817,Carrier,27.0
+817,National Air System,4.0
+818,National Air System,19.0
+820,Carrier,35.0
+822,National Air System,87.0
+825,National Air System,19.0
+827,Carrier,12.0
+827,Late-arriving aircraft,23.0
+834,Carrier,1.0
+834,Late-arriving aircraft,78.0
+839,Carrier,16.0
+839,Late-arriving aircraft,92.0
+840,Weather,103.0
+840,National Air System,17.0
+843,National Air System,23.0
+843,Late-arriving aircraft,23.0
+847,National Air System,11.0
+847,Late-arriving aircraft,102.0
+856,Carrier,14.0
+856,National Air System,4.0
+857,Weather,30.0
+864,Carrier,35.0
+864,National Air System,39.0
+864,Late-arriving aircraft,31.0
+874,Carrier,141.0
+874,National Air System,27.0
+875,National Air System,26.0
+878,National Air System,14.0
+878,Late-arriving aircraft,14.0
+890,Late-arriving aircraft,42.0
+891,Late-arriving aircraft,22.0
+892,Late-arriving aircraft,28.0
+893,Carrier,50.0
+893,National Air System,49.0
+897,Weather,30.0
+897,National Air System,53.0
+900,Carrier,3.0
+900,National Air System,6.0
+900,Late-arriving aircraft,13.0
+903,Late-arriving aircraft,42.0
+905,Carrier,11.0
+905,National Air System,32.0
+919,National Air System,63.0
+919,Late-arriving aircraft,12.0
+932,Carrier,26.0
+936,Late-arriving aircraft,120.0
+938,National Air System,21.0
+940,Late-arriving aircraft,16.0
+945,Carrier,25.0
+945,Late-arriving aircraft,28.0
+946,Carrier,26.0
+950,Carrier,24.0
+950,National Air System,17.0
+956,National Air System,31.0
+968,Carrier,12.0
+968,Late-arriving aircraft,7.0
+969,Late-arriving aircraft,138.0
+984,National Air System,16.0
+988,Carrier,16.0
+988,Late-arriving aircraft,21.0
+992,Carrier,17.0
+997,Late-arriving aircraft,86.0
+999,National Air System,7.0
+999,Late-arriving aircraft,10.0
+1004,Carrier,8.0
+1004,Late-arriving aircraft,8.0
+1018,Late-arriving aircraft,44.0
+1021,Carrier,247.0
+1021,National Air System,8.0
+1027,Weather,20.0
+1027,National Air System,24.0
+1037,Carrier,16.0
+1040,Carrier,18.0
+1040,Late-arriving aircraft,225.0
+1053,Carrier,25.0
+1053,National Air System,5.0
+1053,Late-arriving aircraft,5.0
+1056,National Air System,195.0
+1059,Late-arriving aircraft,29.0
+1064,Carrier,14.0
+1064,National Air System,5.0
+1065,Carrier,1.0
+1065,Late-arriving aircraft,16.0
+1070,Late-arriving aircraft,20.0
+1075,National Air System,16.0
+1077,Weather,105.0
+1077,National Air System,47.0
+1081,National Air System,5.0
+1081,Late-arriving aircraft,36.0
+1084,National Air System,16.0
+1085,National Air System,21.0
+1085,Late-arriving aircraft,103.0
+1101,National Air System,96.0
+1112,Carrier,26.0
+1112,Late-arriving aircraft,23.0
+1113,Carrier,5.0
+1113,Late-arriving aircraft,10.0
+1118,Carrier,55.0
+1120,National Air System,132.0
+1120,Late-arriving aircraft,7.0
+1126,Carrier,27.0
+1127,Late-arriving aircraft,147.0
+1131,National Air System,10.0
+1131,Late-arriving aircraft,16.0
+1136,Carrier,12.0
+1136,National Air System,4.0
+1138,Late-arriving aircraft,55.0
+1159,Carrier,22.0
+1160,National Air System,35.0
+1163,Weather,179.0
+1163,National Air System,29.0
+1167,Carrier,9.0
+1167,National Air System,30.0
+1168,Carrier,33.0
+1169,Carrier,6.0
+1169,National Air System,17.0
+1175,Weather,87.0
+1175,National Air System,10.0
+1177,National Air System,17.0
+1179,National Air System,88.0
+1186,Carrier,154.0
+1187,Late-arriving aircraft,22.0
+1190,National Air System,16.0
+1192,Carrier,1.0
+1192,Weather,40.0
+1192,Late-arriving aircraft,14.0
+1196,Late-arriving aircraft,38.0
+1200,National Air System,18.0
+1203,Carrier,114.0
+1203,National Air System,15.0
+1213,Carrier,16.0
+1215,Late-arriving aircraft,61.0
+1221,Carrier,20.0
+1221,Late-arriving aircraft,71.0
+1222,National Air System,6.0
+1222,Late-arriving aircraft,170.0
+1224,Late-arriving aircraft,73.0
+1226,Carrier,144.0
+1228,Carrier,19.0
+1228,National Air System,41.0
+1233,Late-arriving aircraft,28.0
+1235,Carrier,17.0
+1256,National Air System,37.0
+1257,National Air System,21.0
+1271,National Air System,20.0
+1274,National Air System,37.0
+1274,Late-arriving aircraft,11.0
+1276,National Air System,25.0
+1277,Late-arriving aircraft,201.0
+1291,National Air System,22.0
+1294,Carrier,23.0
+1294,National Air System,27.0
+1296,Carrier,2.0
+1296,Late-arriving aircraft,19.0
+1304,Carrier,244.0
+1304,National Air System,1.0
+1305,Carrier,56.0
+1310,Late-arriving aircraft,30.0
+1314,Carrier,17.0
+1314,National Air System,6.0
+1321,Carrier,7.0
+1321,Late-arriving aircraft,9.0
+1327,National Air System,112.0
+1328,Carrier,3.0
+1328,Late-arriving aircraft,16.0
+1331,Carrier,1.0
+1331,Late-arriving aircraft,39.0
+1333,Carrier,44.0
+1333,Late-arriving aircraft,15.0
+1343,National Air System,19.0
+1344,Late-arriving aircraft,32.0
+1351,Carrier,15.0
+1363,Carrier,11.0
+1363,National Air System,12.0
+1365,Carrier,61.0
+1365,National Air System,3.0
+1367,National Air System,35.0
+1371,National Air System,25.0
+1372,Carrier,16.0
+1372,National Air System,1.0
+1386,Carrier,27.0
+1386,Late-arriving aircraft,105.0
+1388,Carrier,52.0
+1388,National Air System,28.0
+1389,Carrier,29.0
+1389,Late-arriving aircraft,19.0
+1392,Carrier,14.0
+1392,Late-arriving aircraft,117.0
+1401,National Air System,158.0
+1406,National Air System,28.0
+1408,Carrier,68.0
+1408,National Air System,102.0
+1408,Late-arriving aircraft,3.0
+1411,Carrier,8.0
+1411,National Air System,6.0
+1411,Late-arriving aircraft,3.0
+1419,Carrier,24.0
+1419,Late-arriving aircraft,28.0
+1428,Late-arriving aircraft,50.0
+1430,Weather,18.0
+1430,Late-arriving aircraft,11.0
+1435,National Air System,24.0
+1438,Late-arriving aircraft,21.0
+1441,Carrier,44.0
+1441,National Air System,6.0
+1444,Carrier,19.0
+1444,National Air System,3.0
+1449,National Air System,15.0
+1450,Late-arriving aircraft,22.0
+1454,Carrier,3.0
+1454,Late-arriving aircraft,157.0
+1461,Carrier,8.0
+1461,Weather,15.0
+1461,National Air System,16.0
+1466,Carrier,33.0
+1466,National Air System,38.0
+1467,Late-arriving aircraft,48.0
+1479,Carrier,10.0
+1479,Late-arriving aircraft,20.0
+1482,Weather,6.0
+1482,National Air System,33.0
+1484,Carrier,8.0
+1484,National Air System,16.0
+1484,Late-arriving aircraft,14.0
+1486,Carrier,12.0
+1486,Late-arriving aircraft,9.0
+1497,Carrier,4.0
+1497,Late-arriving aircraft,11.0
+1498,Carrier,65.0
+1498,National Air System,45.0
+1499,Late-arriving aircraft,125.0
+1502,Carrier,12.0
+1502,National Air System,90.0
+1514,National Air System,13.0
+1514,Late-arriving aircraft,32.0
+1519,Carrier,99.0
+1519,Weather,114.0
+1519,National Air System,11.0
+1522,Carrier,27.0
+1524,Carrier,32.0
+1524,Late-arriving aircraft,6.0
+1528,Carrier,28.0
+1528,National Air System,73.0
+1533,Carrier,35.0
+1538,National Air System,15.0
+1547,Weather,19.0
+1547,National Air System,16.0
+1547,Late-arriving aircraft,111.0
+1550,Carrier,18.0
+1550,Late-arriving aircraft,4.0
+1568,Carrier,20.0
+1568,Late-arriving aircraft,145.0
+1576,Late-arriving aircraft,23.0
+1580,Late-arriving aircraft,32.0
+1598,Carrier,6.0
+1598,National Air System,17.0
+1604,National Air System,38.0
+1612,Carrier,19.0
+1612,Late-arriving aircraft,60.0
+1613,Late-arriving aircraft,50.0
+1624,Carrier,13.0
+1624,National Air System,1.0
+1624,Late-arriving aircraft,33.0
+1632,Carrier,11.0
+1632,National Air System,8.0
+1640,Carrier,38.0
+1640,National Air System,9.0
+1646,Carrier,14.0
+1646,National Air System,1.0
+1651,Late-arriving aircraft,41.0
+1655,Carrier,35.0
+1655,National Air System,26.0
+1663,Weather,95.0
+1663,National Air System,17.0
+1669,National Air System,15.0
+1669,Late-arriving aircraft,24.0
+1673,Carrier,22.0
+1683,Weather,20.0
+1683,National Air System,40.0
+1683,Late-arriving aircraft,79.0
+1697,Carrier,10.0
+1697,National Air System,37.0
+1703,National Air System,22.0
+1703,Late-arriving aircraft,14.0
+1706,Carrier,53.0
+1706,National Air System,14.0
+1708,Carrier,6.0
+1708,National Air System,15.0
+1710,National Air System,363.0
+1710,Late-arriving aircraft,6.0
+1723,Carrier,5.0
+1723,Late-arriving aircraft,52.0
+1725,National Air System,28.0
+1726,Carrier,10.0
+1726,Late-arriving aircraft,79.0
+1739,Carrier,551.0
+1739,Late-arriving aircraft,79.0
+1745,Carrier,50.0
+1745,Late-arriving aircraft,62.0
+1746,National Air System,15.0
+1757,National Air System,17.0
+1760,Carrier,20.0
+1760,Late-arriving aircraft,79.0
+1766,Carrier,21.0
+1767,Carrier,9.0
+1767,National Air System,8.0
+1770,Carrier,18.0
+1778,Late-arriving aircraft,40.0
+1780,Carrier,40.0
+1782,Carrier,2.0
+1782,National Air System,14.0
+1796,Carrier,5.0
+1796,National Air System,10.0
+1796,Late-arriving aircraft,18.0
+1804,Carrier,35.0
+1804,National Air System,30.0
+1804,Late-arriving aircraft,91.0
+1805,National Air System,34.0
+1807,Carrier,7.0
+1807,National Air System,9.0
+1807,Late-arriving aircraft,11.0
+1810,Carrier,45.0
+1824,Carrier,2.0
+1824,Late-arriving aircraft,42.0
+1829,Carrier,23.0
+1829,Late-arriving aircraft,14.0
+1835,Carrier,139.0
+1835,Late-arriving aircraft,11.0
+1836,Carrier,36.0
+1836,National Air System,11.0
+1836,Late-arriving aircraft,83.0
+1842,National Air System,18.0
+1844,Carrier,29.0
+1852,Late-arriving aircraft,74.0
+1856,Carrier,389.0
+1861,Carrier,14.0
+1861,National Air System,8.0
+1864,National Air System,84.0
+1864,Late-arriving aircraft,992.0
+1865,Late-arriving aircraft,200.0
+1870,National Air System,2.0
+1870,Late-arriving aircraft,19.0
+1877,Late-arriving aircraft,47.0
+1879,National Air System,20.0
+1881,Carrier,17.0
+1881,Late-arriving aircraft,15.0
+1882,Carrier,19.0
+1882,Late-arriving aircraft,17.0
+1884,Carrier,5.0
+1884,Late-arriving aircraft,16.0
+1890,Carrier,9.0
+1890,Late-arriving aircraft,31.0
+1896,National Air System,16.0
+1907,Carrier,21.0
+1908,Carrier,39.0
+1908,National Air System,10.0
+1911,National Air System,6.0
+1911,Late-arriving aircraft,12.0
+1912,Carrier,47.0
+1934,Carrier,25.0
+1934,Late-arriving aircraft,108.0
+1937,Late-arriving aircraft,31.0
+1942,Carrier,16.0
+1943,Carrier,76.0
+1943,Late-arriving aircraft,99.0
+1947,Carrier,2.0
+1947,Late-arriving aircraft,15.0
+1949,Carrier,11.0
+1949,National Air System,33.0
+1949,Late-arriving aircraft,63.0
+1951,Carrier,169.0
+1963,Carrier,1.0
+1963,Late-arriving aircraft,15.0
+1966,National Air System,17.0
+1968,Late-arriving aircraft,16.0
+1970,Late-arriving aircraft,74.0
+1978,Carrier,1.0
+1978,Late-arriving aircraft,57.0
+1988,Carrier,20.0
+1988,National Air System,9.0
+1988,Late-arriving aircraft,89.0
+1991,Carrier,7.0
+1991,National Air System,6.0
+1991,Late-arriving aircraft,6.0
+1992,Carrier,14.0
+1992,National Air System,2.0
+1996,Late-arriving aircraft,81.0
+2003,National Air System,14.0
+2003,Late-arriving aircraft,2.0
+2006,National Air System,15.0
+2010,Carrier,5.0
+2010,National Air System,18.0
+2015,National Air System,17.0
+2017,Carrier,7.0
+2017,National Air System,41.0
+2017,Late-arriving aircraft,6.0
+2018,Late-arriving aircraft,258.0
+2026,Late-arriving aircraft,31.0
+2030,Carrier,9.0
+2030,Late-arriving aircraft,12.0
+2031,National Air System,118.0
+2037,Carrier,75.0
+2037,National Air System,59.0
+2041,Carrier,11.0
+2041,National Air System,25.0
+2041,Late-arriving aircraft,99.0
+2051,Carrier,171.0
+2056,National Air System,16.0
+2056,Late-arriving aircraft,15.0
+2057,Carrier,21.0
+2057,Late-arriving aircraft,4.0
+2062,National Air System,32.0
+2069,Late-arriving aircraft,34.0
+2078,Carrier,120.0
+2086,Late-arriving aircraft,75.0
+2087,Carrier,12.0
+2087,National Air System,25.0
+2089,Weather,38.0
+2089,Late-arriving aircraft,75.0
+2090,Weather,1.0
+2090,National Air System,59.0
+2090,Late-arriving aircraft,89.0
+2092,Late-arriving aircraft,22.0
+2098,National Air System,17.0
+2101,Carrier,226.0
+2104,Weather,78.0
+2104,National Air System,50.0
+2104,Late-arriving aircraft,11.0
+2107,Carrier,20.0
+2107,Late-arriving aircraft,4.0
+2108,Weather,49.0
+2109,Late-arriving aircraft,30.0
+2110,Carrier,15.0
+2112,National Air System,19.0
+2120,Carrier,68.0
+2120,Late-arriving aircraft,50.0
+2121,Late-arriving aircraft,120.0
+2124,National Air System,50.0
+2131,Carrier,21.0
+2132,National Air System,28.0
+2135,National Air System,18.0
+2136,Carrier,15.0
+2147,Carrier,16.0
+2150,Carrier,7.0
+2150,Late-arriving aircraft,47.0
+2152,National Air System,85.0
+2154,Carrier,57.0
+2160,Carrier,15.0
+2160,National Air System,24.0
+2160,Late-arriving aircraft,2.0
+2166,Carrier,19.0
+2173,National Air System,42.0
+2173,Late-arriving aircraft,12.0
+2180,Carrier,46.0
+2180,Late-arriving aircraft,10.0
+2184,Carrier,11.0
+2184,Late-arriving aircraft,7.0
+2188,Carrier,163.0
+2188,National Air System,59.0
+2193,National Air System,49.0
+2193,Late-arriving aircraft,10.0
+2200,National Air System,64.0
+2208,Carrier,26.0
+2216,National Air System,10.0
+2216,Late-arriving aircraft,90.0
+2219,Late-arriving aircraft,59.0
+2222,Carrier,96.0
+2222,Late-arriving aircraft,8.0
+2224,Carrier,7.0
+2224,National Air System,1.0
+2224,Late-arriving aircraft,11.0
+2226,National Air System,23.0
+2229,Carrier,12.0
+2229,National Air System,21.0
+2229,Late-arriving aircraft,137.0
+2230,National Air System,14.0
+2230,Late-arriving aircraft,14.0
+2232,National Air System,15.0
+2232,Late-arriving aircraft,79.0
+2237,Carrier,3.0
+2237,Late-arriving aircraft,60.0
+2238,Carrier,12.0
+2238,Late-arriving aircraft,64.0
+2239,National Air System,16.0
+2243,Weather,7.0
+2243,National Air System,40.0
+2247,Carrier,5.0
+2247,National Air System,17.0
+2247,Late-arriving aircraft,52.0
+2260,Carrier,8.0
+2260,National Air System,2.0
+2260,Late-arriving aircraft,10.0
+2263,Carrier,12.0
+2263,Late-arriving aircraft,164.0
+2265,Weather,1.0
+2265,Late-arriving aircraft,105.0
+2272,Carrier,49.0
+2272,National Air System,16.0
+2272,Late-arriving aircraft,308.0
+2274,Carrier,8.0
+2274,National Air System,39.0
+2276,Carrier,10.0
+2276,Late-arriving aircraft,33.0
+2278,Carrier,92.0
+2278,National Air System,13.0
+2278,Late-arriving aircraft,55.0
+2279,Carrier,6.0
+2279,Late-arriving aircraft,12.0
+2280,National Air System,1.0
+2280,Late-arriving aircraft,132.0
+2281,Carrier,9.0
+2281,Late-arriving aircraft,8.0
+2285,Carrier,6.0
+2285,National Air System,11.0
+2285,Late-arriving aircraft,7.0
+2291,National Air System,36.0
+2295,Carrier,43.0
+2295,National Air System,186.0
+2296,Late-arriving aircraft,104.0
+2303,National Air System,42.0
+2306,Late-arriving aircraft,54.0
+2313,Carrier,32.0
+2324,Carrier,28.0
+2324,Late-arriving aircraft,35.0
+2327,Late-arriving aircraft,65.0
+2328,Late-arriving aircraft,41.0
+2331,Weather,28.0
+2331,Late-arriving aircraft,58.0
+2335,Carrier,14.0
+2335,National Air System,3.0
+2335,Late-arriving aircraft,75.0
+2336,National Air System,213.0
+2336,Security,32.0
+2340,Carrier,75.0
+2340,Late-arriving aircraft,3.0
+2341,Late-arriving aircraft,60.0
+2345,Carrier,181.0
+2345,National Air System,16.0
+2346,Late-arriving aircraft,56.0
+2352,Carrier,3.0
+2352,National Air System,3.0
+2352,Late-arriving aircraft,18.0
+2357,Carrier,57.0
+2357,National Air System,6.0
+2370,National Air System,19.0
+2371,National Air System,3.0
+2371,Late-arriving aircraft,14.0
+2376,National Air System,24.0
+2376,Late-arriving aircraft,99.0
+2377,Carrier,10.0
+2377,National Air System,20.0
+2380,National Air System,25.0
+2394,National Air System,26.0
+2395,Carrier,19.0
+2395,National Air System,38.0
+2398,National Air System,27.0
+2414,Carrier,12.0
+2414,Late-arriving aircraft,29.0
+2423,Carrier,22.0
+2423,Late-arriving aircraft,32.0
+2425,Carrier,19.0
+2425,National Air System,4.0
+2425,Late-arriving aircraft,192.0
+2432,Carrier,7.0
+2432,Late-arriving aircraft,22.0
+2433,Carrier,16.0
+2433,Late-arriving aircraft,49.0
+2439,Late-arriving aircraft,25.0
+2445,Carrier,2.0
+2445,National Air System,41.0
+2451,Carrier,26.0
+2451,National Air System,7.0
+2451,Late-arriving aircraft,3.0
+2456,National Air System,2.0
+2456,Late-arriving aircraft,36.0
+2463,Carrier,12.0
+2463,Late-arriving aircraft,99.0
+2469,Carrier,3.0
+2469,National Air System,3.0
+2469,Late-arriving aircraft,56.0
+2475,National Air System,16.0
+2479,Carrier,64.0
+2481,Carrier,6.0
+2481,National Air System,2.0
+2481,Late-arriving aircraft,24.0
+2482,Carrier,73.0
+2484,Carrier,90.0
+2485,Carrier,96.0
+2487,Carrier,707.0
+2488,Carrier,5.0
+2488,National Air System,13.0
+2500,Carrier,48.0
+2500,National Air System,84.0
+2503,Late-arriving aircraft,21.0
+2504,Carrier,28.0
+2505,Carrier,1.0
+2505,National Air System,28.0
+2505,Late-arriving aircraft,32.0
+2513,Weather,3.0
+2513,National Air System,3.0
+2513,Late-arriving aircraft,22.0
+2527,Carrier,20.0
+2527,Late-arriving aircraft,11.0
+2528,Carrier,35.0
+2528,Late-arriving aircraft,92.0
+2532,Carrier,9.0
+2532,Late-arriving aircraft,20.0
+2533,Carrier,27.0
+2533,National Air System,2.0
+2533,Late-arriving aircraft,28.0
+2535,Carrier,27.0
+2535,National Air System,14.0
+2536,Late-arriving aircraft,27.0
+2540,National Air System,15.0
+2542,National Air System,101.0
+2546,Carrier,26.0
+2547,Carrier,248.0
+2551,Late-arriving aircraft,322.0
+2555,Carrier,20.0
+2555,National Air System,12.0
+2558,Carrier,2.0
+2558,Late-arriving aircraft,33.0
+2560,Carrier,165.0
+2560,National Air System,4.0
+2564,Late-arriving aircraft,22.0
+2569,Carrier,26.0
+2572,Carrier,9.0
+2572,Late-arriving aircraft,30.0
+2577,National Air System,18.0
+2577,Late-arriving aircraft,41.0
+2578,Carrier,20.0
+2578,Late-arriving aircraft,29.0
+2580,National Air System,36.0
+2582,Late-arriving aircraft,79.0
+2584,Carrier,150.0
+2584,Late-arriving aircraft,58.0
+2585,National Air System,16.0
+2592,National Air System,15.0
+2596,National Air System,2.0
+2596,Late-arriving aircraft,19.0
+2604,Carrier,1.0
+2604,Late-arriving aircraft,28.0
+2607,Late-arriving aircraft,16.0
+2615,Late-arriving aircraft,77.0
+2619,Late-arriving aircraft,41.0
+2632,Late-arriving aircraft,143.0
+2637,Carrier,694.0
+2637,National Air System,6.0
+2641,Carrier,15.0
+2641,National Air System,7.0
+2647,Late-arriving aircraft,63.0
+2649,Carrier,1.0
+2649,National Air System,2.0
+2649,Late-arriving aircraft,51.0
+2659,Carrier,16.0
+2659,Late-arriving aircraft,27.0
+2661,Carrier,28.0
+2661,Late-arriving aircraft,33.0
+2662,Carrier,55.0
+2662,Late-arriving aircraft,16.0
+2664,National Air System,7.0
+2664,Late-arriving aircraft,21.0
+2669,National Air System,2.0
+2669,Late-arriving aircraft,204.0
+2672,Carrier,9.0
+2672,Late-arriving aircraft,69.0
+2674,Carrier,3.0
+2674,National Air System,14.0
+2674,Late-arriving aircraft,5.0
+2677,Weather,121.0
+2677,Late-arriving aircraft,2.0
+2678,Carrier,26.0
+2678,National Air System,4.0
+2678,Late-arriving aircraft,62.0
+2691,Carrier,8.0
+2691,National Air System,15.0
+2695,Weather,113.0
+2695,National Air System,6.0
+2696,Carrier,17.0
+2699,Carrier,30.0
+2699,National Air System,5.0
+2705,Late-arriving aircraft,34.0
+2708,Carrier,66.0
+2711,Weather,99.0
+2711,National Air System,44.0
+2711,Late-arriving aircraft,35.0
+2713,Carrier,5.0
+2713,Late-arriving aircraft,37.0
+2717,Carrier,8.0
+2717,National Air System,4.0
+2717,Late-arriving aircraft,244.0
+2731,National Air System,17.0
+2741,Carrier,15.0
+2748,Carrier,4.0
+2748,National Air System,6.0
+2748,Late-arriving aircraft,10.0
+2751,National Air System,33.0
+2755,National Air System,38.0
+2756,Carrier,34.0
+2756,National Air System,10.0
+2756,Late-arriving aircraft,21.0
+2763,Carrier,636.0
+2763,Late-arriving aircraft,242.0
+2774,National Air System,7.0
+2774,Late-arriving aircraft,8.0
+2775,Late-arriving aircraft,39.0
+2778,Carrier,80.0
+2778,National Air System,22.0
+2778,Late-arriving aircraft,173.0
+2787,Carrier,3.0
+2787,Late-arriving aircraft,52.0
+2790,Carrier,15.0
+2790,National Air System,4.0
+2790,Late-arriving aircraft,6.0
+2794,Carrier,3.0
+2794,Late-arriving aircraft,77.0
+2795,Weather,92.0
+2795,National Air System,77.0
+2804,Carrier,22.0
+2823,Late-arriving aircraft,69.0
+2830,Weather,14.0
+2830,National Air System,54.0
+2830,Late-arriving aircraft,84.0
+2833,Carrier,132.0
+2837,Carrier,16.0
+2837,National Air System,2.0
+2846,Carrier,52.0
+2846,National Air System,16.0
+2851,Late-arriving aircraft,34.0
+2853,Carrier,34.0
+2853,National Air System,5.0
+2868,Carrier,6.0
+2868,National Air System,6.0
+2868,Late-arriving aircraft,35.0
+2870,Carrier,79.0
+2878,Carrier,13.0
+2878,Late-arriving aircraft,25.0
+2879,Late-arriving aircraft,50.0
+2880,Carrier,157.0
+2880,National Air System,8.0
+2883,Carrier,57.0
+2883,National Air System,139.0
+2886,Carrier,84.0
+2886,Late-arriving aircraft,25.0
+2887,Weather,5.0
+2887,Late-arriving aircraft,91.0
+2891,Carrier,64.0
+2892,Carrier,301.0
+2893,Carrier,4.0
+2893,Late-arriving aircraft,37.0
+2896,National Air System,27.0
+2897,National Air System,19.0
+2897,Late-arriving aircraft,29.0
+2918,Late-arriving aircraft,43.0
+2925,Weather,1.0
+2925,Late-arriving aircraft,63.0
+2937,Late-arriving aircraft,45.0
+2945,Weather,182.0
+2957,Late-arriving aircraft,69.0
+2960,National Air System,28.0
+2961,National Air System,47.0
+2961,Late-arriving aircraft,53.0
+2964,Carrier,9.0
+2964,Late-arriving aircraft,17.0
+2970,Carrier,4.0
+2970,Late-arriving aircraft,25.0
+2971,Late-arriving aircraft,49.0
+2976,Carrier,39.0
+2976,Late-arriving aircraft,46.0
+2977,National Air System,18.0
+2978,Carrier,16.0
+2978,Late-arriving aircraft,56.0
+2991,Carrier,5.0
+2991,Late-arriving aircraft,54.0
+2992,Carrier,35.0
+2992,National Air System,9.0
+2999,Carrier,33.0
+2999,Late-arriving aircraft,24.0
+3000,National Air System,36.0
+3002,Weather,433.0
+3002,National Air System,40.0
+3003,National Air System,18.0
+3014,Carrier,285.0
+3016,Weather,408.0
+3016,National Air System,32.0
+3016,Late-arriving aircraft,474.0
+3018,National Air System,19.0
+3023,Carrier,1.0
+3023,Late-arriving aircraft,33.0
+3032,Carrier,6.0
+3032,Late-arriving aircraft,29.0
+3035,National Air System,46.0
+3036,Carrier,10.0
+3036,National Air System,22.0
+3046,Carrier,36.0
+3049,Carrier,7.0
+3049,Late-arriving aircraft,97.0
+3054,Carrier,9.0
+3054,National Air System,24.0
+3056,Carrier,15.0
+3056,National Air System,51.0
+3058,Carrier,41.0
+3058,Late-arriving aircraft,88.0
+3067,Carrier,61.0
+3067,Late-arriving aircraft,43.0
+3072,Late-arriving aircraft,137.0
+3074,Carrier,77.0
+3078,Carrier,36.0
+3078,Late-arriving aircraft,5.0
+3085,Carrier,38.0
+3085,National Air System,6.0
+3092,Carrier,74.0
+3098,Carrier,60.0
+3099,Carrier,1.0
+3099,National Air System,9.0
+3099,Late-arriving aircraft,23.0
+3101,Carrier,7.0
+3101,National Air System,1.0
+3101,Late-arriving aircraft,28.0
+3102,National Air System,20.0
+3102,Late-arriving aircraft,125.0
+3115,Weather,2.0
+3115,National Air System,36.0
+3115,Late-arriving aircraft,26.0
+3117,Carrier,13.0
+3117,Late-arriving aircraft,105.0
+3121,Carrier,50.0
+3122,Late-arriving aircraft,27.0
+3123,Carrier,13.0
+3123,National Air System,39.0
+3134,Carrier,8.0
+3134,National Air System,7.0
+3135,Carrier,47.0
+3135,National Air System,16.0
+3138,Carrier,2.0
+3138,National Air System,33.0
+3138,Late-arriving aircraft,127.0
+3139,Carrier,8.0
+3139,National Air System,6.0
+3139,Late-arriving aircraft,28.0
+3140,Late-arriving aircraft,59.0
+3144,Carrier,34.0
+3144,National Air System,5.0
+3146,Late-arriving aircraft,134.0
+3147,Late-arriving aircraft,23.0
+3152,Late-arriving aircraft,52.0
+3153,Carrier,10.0
+3153,National Air System,18.0
+3156,Late-arriving aircraft,108.0
+3158,Carrier,48.0
+3158,Late-arriving aircraft,11.0
+3162,Late-arriving aircraft,68.0
+3165,Carrier,115.0
+3171,National Air System,55.0
+3171,Late-arriving aircraft,9.0
+3178,National Air System,93.0
+3186,Late-arriving aircraft,29.0
+3203,Carrier,30.0
+3205,Carrier,112.0
+3205,National Air System,5.0
+3211,Carrier,2.0
+3211,Late-arriving aircraft,20.0
+3218,Late-arriving aircraft,34.0
+3233,Carrier,98.0
+3236,National Air System,18.0
+3242,National Air System,13.0
+3242,Late-arriving aircraft,54.0
+3248,Carrier,4.0
+3248,Late-arriving aircraft,43.0
+3251,National Air System,29.0
+3256,Carrier,1.0
+3256,Late-arriving aircraft,98.0
+3261,Late-arriving aircraft,96.0
+3270,Carrier,9.0
+3270,Late-arriving aircraft,10.0
+3276,Weather,153.0
+3277,Weather,35.0
+3277,National Air System,26.0
+3280,National Air System,21.0
+3284,Carrier,11.0
+3284,National Air System,25.0
+3285,Late-arriving aircraft,77.0
+3286,National Air System,15.0
+3287,Carrier,40.0
+3287,Late-arriving aircraft,26.0
+3288,National Air System,14.0
+3288,Late-arriving aircraft,92.0
+3301,Carrier,61.0
+3301,Late-arriving aircraft,3.0
+3306,Weather,29.0
+3306,National Air System,85.0
+3309,National Air System,17.0
+3319,Carrier,24.0
+3319,Late-arriving aircraft,2.0
+3322,Carrier,14.0
+3322,National Air System,13.0
+3327,Carrier,11.0
+3327,Late-arriving aircraft,24.0
+3330,Carrier,22.0
+3330,National Air System,5.0
+3332,National Air System,47.0
+3332,Late-arriving aircraft,5.0
+3333,Carrier,4.0
+3333,National Air System,111.0
+3333,Late-arriving aircraft,52.0
+3345,Late-arriving aircraft,48.0
+3349,Carrier,7.0
+3349,Late-arriving aircraft,44.0
+3350,Carrier,28.0
+3351,Carrier,14.0
+3351,National Air System,1.0
+3355,National Air System,21.0
+3363,Carrier,25.0
+3363,National Air System,14.0
+3363,Late-arriving aircraft,20.0
+3364,Late-arriving aircraft,23.0
+3370,Carrier,48.0
+3372,Weather,20.0
+3373,Carrier,23.0
+3373,National Air System,2.0
+3373,Late-arriving aircraft,13.0
+3382,National Air System,16.0
+3386,Late-arriving aircraft,73.0
+3389,National Air System,28.0
+3389,Late-arriving aircraft,20.0
+3393,Carrier,6.0
+3393,Late-arriving aircraft,39.0
+3404,Carrier,6.0
+3404,Late-arriving aircraft,57.0
+3413,Carrier,188.0
+3414,National Air System,18.0
+3417,Carrier,2.0
+3417,National Air System,5.0
+3417,Late-arriving aircraft,15.0
+3421,Carrier,8.0
+3421,Late-arriving aircraft,86.0
+3423,Carrier,4.0
+3423,Late-arriving aircraft,66.0
+3428,Weather,39.0
+3428,Late-arriving aircraft,44.0
+3432,National Air System,22.0
+3432,Late-arriving aircraft,23.0
+3433,Carrier,77.0
+3436,National Air System,15.0
+3441,Carrier,8.0
+3441,National Air System,11.0
+3442,Carrier,48.0
+3443,Late-arriving aircraft,19.0
+3444,National Air System,45.0
+3444,Late-arriving aircraft,39.0
+3448,Carrier,35.0
+3448,National Air System,11.0
+3449,Carrier,72.0
+3449,Late-arriving aircraft,163.0
+3456,Carrier,47.0
+3456,Late-arriving aircraft,39.0
+3458,National Air System,41.0
+3459,Carrier,13.0
+3459,National Air System,2.0
+3461,Carrier,4.0
+3461,Late-arriving aircraft,27.0
+3462,National Air System,133.0
+3469,Carrier,35.0
+3469,National Air System,15.0
+3470,Carrier,16.0
+3470,National Air System,13.0
+3471,National Air System,31.0
+3472,Carrier,8.0
+3472,Late-arriving aircraft,25.0
+3477,Weather,6.0
+3477,National Air System,9.0
+3477,Late-arriving aircraft,15.0
+3483,Carrier,1454.0
+3483,National Air System,38.0
+3483,Late-arriving aircraft,8.0
+3486,Carrier,4.0
+3486,Late-arriving aircraft,89.0
+3490,Carrier,28.0
+3490,National Air System,2.0
+3493,Carrier,622.0
+3493,National Air System,5.0
+3493,Late-arriving aircraft,55.0
+3496,Carrier,220.0
+3496,National Air System,3.0
+3498,National Air System,23.0
+3499,Late-arriving aircraft,45.0
+3502,Carrier,39.0
+3507,Carrier,13.0
+3507,National Air System,13.0
+3507,Late-arriving aircraft,4.0
+3508,Carrier,11.0
+3508,National Air System,13.0
+3508,Late-arriving aircraft,10.0
+3515,National Air System,51.0
+3515,Security,15.0
+3516,Carrier,13.0
+3516,National Air System,2.0
+3517,Late-arriving aircraft,40.0
+3519,National Air System,38.0
+3519,Late-arriving aircraft,92.0
+3522,Carrier,2.0
+3522,Late-arriving aircraft,22.0
+3526,Carrier,3.0
+3526,Late-arriving aircraft,55.0
+3532,Carrier,224.0
+3547,Carrier,33.0
+3559,National Air System,36.0
+3560,Carrier,21.0
+3566,Carrier,340.0
+3574,Carrier,22.0
+3574,National Air System,46.0
+3574,Late-arriving aircraft,15.0
+3578,Carrier,54.0
+3579,National Air System,17.0
+3580,Carrier,39.0
+3580,Late-arriving aircraft,7.0
+3581,National Air System,20.0
+3582,Carrier,10.0
+3582,National Air System,1.0
+3582,Late-arriving aircraft,51.0
+3584,Weather,35.0
+3584,National Air System,25.0
+3587,Carrier,3.0
+3587,Late-arriving aircraft,20.0
+3592,National Air System,53.0
+3592,Late-arriving aircraft,1.0
+3593,Carrier,85.0
+3594,Late-arriving aircraft,76.0
+3595,Carrier,25.0
+3595,National Air System,5.0
+3603,Weather,472.0
+3611,Carrier,8.0
+3611,National Air System,9.0
+3612,Late-arriving aircraft,30.0
+3618,Weather,24.0
+3621,Carrier,21.0
+3621,National Air System,12.0
+3627,Late-arriving aircraft,105.0
+3628,Carrier,3.0
+3628,National Air System,39.0
+3628,Late-arriving aircraft,27.0
+3631,Weather,167.0
+3637,National Air System,51.0
+3643,Carrier,199.0
+3643,National Air System,3.0
+3644,Carrier,80.0
+3652,Carrier,56.0
+3653,National Air System,15.0
+3653,Late-arriving aircraft,103.0
+3656,Carrier,8.0
+3656,National Air System,13.0
+3658,Late-arriving aircraft,20.0
+3661,Late-arriving aircraft,172.0
+3668,Carrier,60.0
+3670,National Air System,6.0
+3670,Late-arriving aircraft,213.0
+3674,Carrier,63.0
+3674,Late-arriving aircraft,10.0
+3683,Carrier,19.0
+3684,Late-arriving aircraft,17.0
+3703,Carrier,1.0
+3703,Late-arriving aircraft,20.0
+3704,National Air System,65.0
+3712,National Air System,12.0
+3712,Late-arriving aircraft,57.0
+3715,Carrier,8.0
+3715,National Air System,9.0
+3715,Late-arriving aircraft,113.0
+3720,National Air System,61.0
+3721,Carrier,100.0
+3723,Carrier,18.0
+3723,National Air System,3.0
+3723,Late-arriving aircraft,128.0
+3725,National Air System,46.0
+3726,National Air System,26.0
+3728,Carrier,104.0
+3728,National Air System,6.0
+3728,Late-arriving aircraft,58.0
+3733,National Air System,17.0
+3734,Carrier,14.0
+3734,Late-arriving aircraft,32.0
+3740,National Air System,8.0
+3740,Late-arriving aircraft,62.0
+3741,Carrier,100.0
+3744,Carrier,1.0
+3744,Late-arriving aircraft,55.0
+3747,Carrier,6.0
+3747,National Air System,32.0
+3755,Late-arriving aircraft,35.0
+3759,Carrier,22.0
+3759,National Air System,11.0
+3761,National Air System,76.0
+3763,Carrier,24.0
+3766,Carrier,21.0
+3778,National Air System,37.0
+3787,National Air System,46.0
+3798,Carrier,3.0
+3798,National Air System,6.0
+3798,Late-arriving aircraft,26.0
+3799,Carrier,1.0
+3799,National Air System,12.0
+3799,Late-arriving aircraft,220.0
+3800,Weather,28.0
+3800,Late-arriving aircraft,35.0
+3801,Weather,21.0
+3801,National Air System,33.0
+3801,Late-arriving aircraft,5.0
+3804,National Air System,24.0
+3805,National Air System,21.0
+3807,Carrier,30.0
+3808,National Air System,1.0
+3808,Late-arriving aircraft,32.0
+3809,Carrier,16.0
+3813,National Air System,59.0
+3816,National Air System,18.0
+3822,National Air System,20.0
+3826,National Air System,16.0
+3829,National Air System,10.0
+3829,Late-arriving aircraft,55.0
+3848,Carrier,1.0
+3848,National Air System,24.0
+3852,Carrier,2.0
+3852,Late-arriving aircraft,66.0
+3853,Carrier,17.0
+3853,National Air System,3.0
+3854,Weather,99.0
+3854,National Air System,19.0
+3863,Carrier,15.0
+3863,Late-arriving aircraft,67.0
+3875,Late-arriving aircraft,53.0
+3876,Carrier,23.0
+3882,Carrier,26.0
+3882,Late-arriving aircraft,9.0
+3884,Carrier,73.0
+3890,Carrier,6.0
+3890,National Air System,24.0
+3890,Late-arriving aircraft,2.0
+3899,Weather,18.0
+3899,Late-arriving aircraft,31.0
+3904,Late-arriving aircraft,174.0
+3909,Carrier,9.0
+3909,Late-arriving aircraft,115.0
+3913,Carrier,231.0
+3921,Carrier,1.0
+3921,Late-arriving aircraft,27.0
+3923,Carrier,21.0
+3923,Late-arriving aircraft,45.0
+3927,Carrier,20.0
+3927,National Air System,38.0
+3927,Late-arriving aircraft,19.0
+3932,National Air System,53.0
+3932,Late-arriving aircraft,31.0
+3934,Carrier,29.0
+3934,National Air System,7.0
+3936,Carrier,132.0
+3959,Carrier,16.0
+3961,Carrier,38.0
+3963,Carrier,274.0
+3964,Carrier,9.0
+3964,National Air System,14.0
+3982,Carrier,9.0
+3982,National Air System,27.0
+3989,National Air System,31.0
+3989,Late-arriving aircraft,11.0
+3997,Weather,24.0
+3997,National Air System,34.0
+4007,Late-arriving aircraft,105.0
+4008,Carrier,13.0
+4008,National Air System,4.0
+4011,Carrier,435.0
+4012,Carrier,2.0
+4012,Late-arriving aircraft,17.0
+4031,Carrier,25.0
+4035,Weather,98.0
+4041,Carrier,30.0
+4041,Weather,37.0
+4041,National Air System,16.0
+4042,Weather,31.0
+4043,National Air System,8.0
+4043,Late-arriving aircraft,27.0
+4055,Weather,16.0
+4062,National Air System,19.0
+4069,Carrier,5.0
+4069,National Air System,10.0
+4069,Late-arriving aircraft,151.0
+4074,Carrier,31.0
+4075,Weather,71.0
+4075,National Air System,96.0
+4085,Weather,10.0
+4085,National Air System,13.0
+4087,Carrier,97.0
+4087,National Air System,25.0
+4102,Carrier,118.0
+4104,Carrier,29.0
+4105,Carrier,18.0
+4108,Carrier,17.0
+4108,Late-arriving aircraft,53.0
+4109,Late-arriving aircraft,52.0
+4113,Carrier,75.0
+4118,Carrier,115.0
+4119,National Air System,15.0
+4119,Late-arriving aircraft,41.0
+4122,Carrier,49.0
+4122,National Air System,5.0
+4122,Late-arriving aircraft,17.0
+4127,Carrier,31.0
+4131,Weather,127.0
+4131,National Air System,52.0
+4131,Late-arriving aircraft,6.0
+4133,Carrier,103.0
+4133,National Air System,41.0
+4133,Late-arriving aircraft,71.0
+4141,Weather,392.0
+4141,National Air System,2.0
+4144,Carrier,100.0
+4148,Carrier,25.0
+4154,Late-arriving aircraft,25.0
+4155,Weather,40.0
+4155,National Air System,9.0
+4157,Carrier,28.0
+4157,National Air System,24.0
+4158,Weather,22.0
+4165,Carrier,19.0
+4165,National Air System,2.0
+4166,Weather,10.0
+4166,Late-arriving aircraft,29.0
+4174,Carrier,16.0
+4175,National Air System,34.0
+4175,Late-arriving aircraft,72.0
+4181,Carrier,15.0
+4189,National Air System,8.0
+4189,Late-arriving aircraft,12.0
+4197,Carrier,163.0
+4197,National Air System,1.0
+4198,Carrier,29.0
+4199,Carrier,1.0
+4199,Late-arriving aircraft,15.0
+4202,Late-arriving aircraft,27.0
+4209,Carrier,105.0
+4211,National Air System,12.0
+4211,Late-arriving aircraft,27.0
+4217,National Air System,20.0
+4217,Late-arriving aircraft,17.0
+4223,Carrier,42.0
+4232,Late-arriving aircraft,77.0
+4243,Weather,15.0
+4243,National Air System,54.0
+4243,Late-arriving aircraft,31.0
+4249,Carrier,26.0
+4249,National Air System,1.0
+4263,National Air System,16.0
+4263,Late-arriving aircraft,99.0
+4265,Carrier,51.0
+4273,Carrier,22.0
+4283,Carrier,377.0
+4286,National Air System,20.0
+4287,National Air System,27.0
+4291,Late-arriving aircraft,18.0
+4298,National Air System,20.0
+4306,Late-arriving aircraft,68.0
+4311,National Air System,3.0
+4311,Late-arriving aircraft,90.0
+4327,Late-arriving aircraft,29.0
+4331,Late-arriving aircraft,48.0
+4332,Carrier,7.0
+4332,National Air System,25.0
+4332,Late-arriving aircraft,4.0
+4333,Carrier,7.0
+4333,National Air System,1.0
+4333,Late-arriving aircraft,59.0
+4334,Carrier,394.0
+4334,National Air System,7.0
+4334,Late-arriving aircraft,87.0
+4342,Late-arriving aircraft,53.0
+4344,Late-arriving aircraft,46.0
+4347,Carrier,9.0
+4347,National Air System,11.0
+4347,Late-arriving aircraft,28.0
+4352,Late-arriving aircraft,52.0
+4355,National Air System,21.0
+4361,National Air System,54.0
+4368,National Air System,19.0
+4373,National Air System,22.0
+4373,Late-arriving aircraft,143.0
+4376,Late-arriving aircraft,52.0
+4388,Late-arriving aircraft,21.0
+4389,National Air System,16.0
+4393,Carrier,347.0
+4398,Carrier,19.0
+4398,National Air System,27.0
+4405,Carrier,5.0
+4405,Late-arriving aircraft,49.0
+4409,Carrier,60.0
+4413,Late-arriving aircraft,37.0
+4415,National Air System,31.0
+4425,Late-arriving aircraft,17.0
+4430,Weather,51.0
+4433,Late-arriving aircraft,104.0
+4446,Carrier,28.0
+4449,National Air System,5.0
+4449,Late-arriving aircraft,25.0
+4450,Carrier,69.0
+4450,National Air System,7.0
+4457,National Air System,22.0
+4457,Security,9.0
+4459,Carrier,16.0
+4461,Carrier,30.0
+4467,Carrier,8.0
+4467,Late-arriving aircraft,158.0
+4471,Carrier,8.0
+4471,Late-arriving aircraft,18.0
+4474,Carrier,38.0
+4476,Late-arriving aircraft,166.0
+4478,Carrier,7.0
+4478,National Air System,15.0
+4478,Late-arriving aircraft,111.0
+4479,Carrier,49.0
+4481,Weather,17.0
+4481,Late-arriving aircraft,3.0
+4482,Carrier,47.0
+4482,National Air System,15.0
+4482,Late-arriving aircraft,22.0
+4497,Weather,113.0
+4502,Carrier,1.0
+4502,Late-arriving aircraft,30.0
+4504,National Air System,15.0
+4506,National Air System,23.0
+4506,Late-arriving aircraft,31.0
+4507,National Air System,7.0
+4507,Late-arriving aircraft,8.0
+4517,National Air System,15.0
+4523,Carrier,75.0
+4523,National Air System,10.0
+4533,National Air System,38.0
+4534,National Air System,8.0
+4534,Late-arriving aircraft,8.0
+4540,National Air System,26.0
+4542,Late-arriving aircraft,27.0
+4548,Late-arriving aircraft,978.0
+4550,Weather,57.0
+4550,National Air System,110.0
+4566,Weather,17.0
+4566,Late-arriving aircraft,8.0
+4582,Weather,160.0
+4582,National Air System,9.0
+4583,Carrier,111.0
+4592,National Air System,20.0
+4594,Carrier,16.0
+4594,Late-arriving aircraft,198.0
+4596,National Air System,25.0
+4612,National Air System,33.0
+4614,National Air System,14.0
+4614,Late-arriving aircraft,17.0
+4616,Weather,75.0
+4616,National Air System,9.0
+4617,National Air System,45.0
+4620,Weather,75.0
+4620,National Air System,51.0
+4620,Late-arriving aircraft,34.0
+4627,Late-arriving aircraft,98.0
+4634,Carrier,42.0
+4634,National Air System,52.0
+4643,Carrier,344.0
+4644,Carrier,19.0
+4645,Carrier,5.0
+4645,National Air System,2.0
+4645,Late-arriving aircraft,14.0
+4648,Carrier,19.0
+4652,Weather,132.0
+4652,National Air System,42.0
+4653,Carrier,13.0
+4653,National Air System,10.0
+4653,Late-arriving aircraft,1.0
+4654,Carrier,29.0
+4663,Weather,102.0
+4663,National Air System,1.0
+4666,Carrier,54.0
+4666,Late-arriving aircraft,2.0
+4672,National Air System,235.0
+4675,Late-arriving aircraft,88.0
+4684,Late-arriving aircraft,28.0
+4692,Carrier,196.0
+4696,Carrier,1.0
+4696,Late-arriving aircraft,75.0
+4697,National Air System,32.0
+4699,National Air System,16.0
+4701,Late-arriving aircraft,1169.0
+4704,Carrier,26.0
+4704,National Air System,53.0
+4704,Late-arriving aircraft,10.0
+4711,Carrier,31.0
+4711,Late-arriving aircraft,28.0
+4715,Carrier,43.0
+4723,Carrier,9.0
+4723,Late-arriving aircraft,73.0
+4731,Carrier,7.0
+4731,National Air System,12.0
+4732,Carrier,156.0
+4732,National Air System,2.0
+4739,Carrier,13.0
+4739,National Air System,18.0
+4741,National Air System,22.0
+4746,Late-arriving aircraft,188.0
+4749,National Air System,20.0
+4752,Carrier,19.0
+4755,National Air System,29.0
+4755,Late-arriving aircraft,87.0
+4759,National Air System,44.0
+4767,National Air System,22.0
+4767,Late-arriving aircraft,18.0
+4769,Carrier,23.0
+4769,Late-arriving aircraft,151.0
+4774,Weather,1.0
+4774,Late-arriving aircraft,46.0
+4777,Weather,56.0
+4778,Late-arriving aircraft,53.0
+4780,Carrier,128.0
+4782,National Air System,96.0
+4784,Carrier,2.0
+4784,Late-arriving aircraft,46.0
+4789,National Air System,31.0
+4792,Weather,42.0
+4800,Carrier,1279.0
+4800,Late-arriving aircraft,22.0
+4806,National Air System,19.0
+4817,Weather,71.0
+4819,Carrier,13.0
+4819,Late-arriving aircraft,72.0
+4820,Carrier,14.0
+4820,National Air System,20.0
+4820,Late-arriving aircraft,78.0
+4825,Late-arriving aircraft,21.0
+4826,National Air System,9.0
+4826,Late-arriving aircraft,130.0
+4833,Carrier,149.0
+4833,National Air System,72.0
+4835,National Air System,21.0
+4839,Weather,53.0
+4843,National Air System,16.0
+4848,Carrier,12.0
+4848,National Air System,73.0
+4849,Carrier,23.0
+4850,Weather,142.0
+4850,National Air System,38.0
+4857,Carrier,16.0
+4857,National Air System,9.0
+4858,National Air System,29.0
+4858,Late-arriving aircraft,83.0
+4867,Carrier,2.0
+4867,National Air System,21.0
+4867,Late-arriving aircraft,16.0
+4868,Carrier,30.0
+4868,Late-arriving aircraft,19.0
+4873,Carrier,15.0
+4873,Late-arriving aircraft,24.0
+4877,Carrier,159.0
+4877,National Air System,8.0
+4882,Carrier,108.0
+4882,National Air System,22.0
+4883,Carrier,36.0
+4883,National Air System,18.0
+4890,Carrier,42.0
+4890,Late-arriving aircraft,17.0
+4891,Late-arriving aircraft,38.0
+4897,Carrier,28.0
+4897,Weather,147.0
+4897,National Air System,11.0
+4900,Weather,5.0
+4900,National Air System,43.0
+4900,Late-arriving aircraft,147.0
+4902,Carrier,20.0
+4902,National Air System,10.0
+4907,Carrier,7.0
+4907,National Air System,13.0
+4916,Weather,40.0
+4927,Carrier,30.0
+4927,National Air System,27.0
+4935,National Air System,15.0
+4937,Carrier,43.0
+4937,National Air System,8.0
+4938,National Air System,1.0
+4938,Late-arriving aircraft,30.0
+4939,Weather,151.0
+4939,National Air System,97.0
+4941,Carrier,323.0
+4944,Carrier,67.0
+4944,National Air System,33.0
+4944,Late-arriving aircraft,6.0
+4953,Carrier,35.0
+4953,National Air System,5.0
+4968,National Air System,27.0
+4968,Late-arriving aircraft,200.0
+4971,Weather,63.0
+4971,National Air System,27.0
+4973,National Air System,72.0
+4978,Carrier,15.0
+4978,National Air System,12.0
+4981,National Air System,17.0
+4983,National Air System,24.0
+4985,Carrier,248.0
+4986,National Air System,39.0
+4994,Carrier,9.0
+4994,National Air System,10.0

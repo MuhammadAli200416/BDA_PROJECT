@@ -1,0 +1,41 @@
+Origin,OriginAirportName,OriginCityName,OriginLat,OriginLon,departures,pct_delayed,avg_dep_delay,avg_taxi_out
+MIA,Miami International Airport,"Miami, FL",25.796011,-80.289751,102,36.3,18.3,22.3
+DFW,Dallas Fort Worth International Airport,"Dallas/Fort Worth, TX",32.896801,-97.038002,203,33.0,17.2,20.0
+MSY,Louis Armstrong New Orleans International Airport,"New Orleans, LA",29.993401,-90.264673,37,32.4,42.7,16.3
+DTW,Detroit Metropolitan Wayne County Airport,"Detroit, MI",42.21377,-83.353786,90,31.1,16.4,23.1
+FLL,Fort Lauderdale Hollywood International Airport,"Fort Lauderdale, FL",26.072599,-80.152702,73,30.1,21.8,21.4
+ORD,Chicago O'Hare International Airport,"Chicago, IL",41.9786,-87.9048,184,29.9,25.1,25.4
+BWI,Baltimore/Washington International Thurgood Marshall Airport,"Baltimore, MD",39.1754,-76.668297,56,26.8,15.9,16.1
+LGA,LaGuardia Airport,"New York, NY",40.777199,-73.872597,130,26.2,26.4,25.6
+JFK,John F. Kennedy International Airport,"New York, NY",40.639447,-73.779317,79,25.3,15.7,24.1
+LAX,Los Angeles International Airport,"Los Angeles, CA",33.942501,-118.407997,148,25.0,7.8,19.2
+SAN,San Diego International Airport,"San Diego, CA",32.733601,-117.190002,73,24.7,6.8,18.9
+CLT,Charlotte Douglas International Airport,"Charlotte, NC",35.2140007019043,-80.94309997558594,172,24.4,13.1,18.1
+BOS,Boston Logan International Airport,"Boston, MA",42.36197,-71.0079,87,24.1,9.0,21.9
+TPA,Tampa International Airport,"Tampa, FL",27.9755,-82.533203,54,24.1,16.4,14.9
+DAL,Dallas Love Field,"Dallas, TX",32.844776,-96.847653,46,23.9,14.7,11.4
+STL,St. Louis Lambert International Airport,"St. Louis, MO",38.748697,-90.370003,34,23.5,13.2,13.2
+MCO,Orlando International Airport,"Orlando, FL",28.429399490356445,-81.30899810791016,119,23.5,15.1,17.6
+DCA,Ronald Reagan Washington National Airport,"Washington, DC",38.8521,-77.037697,112,23.2,17.8,22.4
+LAS,Harry Reid International Airport,"Las Vegas, NV",36.083361,-115.151817,117,23.1,7.5,17.9
+RSW,Southwest Florida International Airport,"Fort Myers, FL",26.534685,-81.752816,40,22.5,34.5,14.9
+DEN,Denver International Airport,"Denver, CO",39.860027,-104.673792,202,22.3,17.3,18.6
+SEA,Seattle–Tacoma International Airport,"Seattle, WA",47.447943,-122.310276,99,22.2,11.7,19.1
+HNL,Daniel K. Inouye International Airport,"Honolulu, HI",21.318387,-157.92567,41,22.0,8.2,17.5
+PDX,Portland International Airport,"Portland, OR",45.588699,-122.598,37,21.6,22.1,15.4
+ATL,Hartsfield Jackson Atlanta International Airport,"Atlanta, GA",33.6367,-84.428101,256,21.5,9.8,16.4
+EWR,Newark Liberty International Airport,"Newark, NJ",40.6894,-74.170545,85,21.2,10.2,22.5
+SFO,San Francisco International Airport,"San Francisco, CA",37.619806,-122.374821,110,20.9,13.3,19.7
+PHX,Phoenix Sky Harbor International Airport,"Phoenix, AZ",33.435302,-112.005905,148,20.9,21.5,15.9
+IAH,George Bush Intercontinental Airport,"Houston, TX",29.9844,-95.3414,83,20.5,22.0,19.1
+RDU,Raleigh-Durham International Airport,"Raleigh/Durham, NC",35.878659,-78.7873,45,20.0,5.3,20.2
+BNA,Nashville International Airport,"Nashville, TN",36.1245,-86.6782,66,19.7,14.0,17.6
+MDW,Chicago Midway International Airport,"Chicago, IL",41.785999,-87.752403,54,18.5,17.3,16.8
+PHL,Philadelphia International Airport,"Philadelphia, PA",39.871899,-75.241096,77,18.2,9.1,21.1
+SLC,Salt Lake City International Airport,"Salt Lake City, UT",40.78886,-111.979866,70,17.1,11.1,22.1
+OAK,Oakland San Francisco Bay Airport,"Oakland, CA",37.720085,-122.221184,43,16.3,9.9,13.0
+MSP,Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field,"Minneapolis, MN",44.880081,-93.221741,68,16.2,11.8,22.1
+SJC,Mineta San Jose International Airport,"San Jose, CA",37.362452,-121.929188,33,15.2,7.5,12.9
+HOU,William P. Hobby Airport,"Houston, TX",29.645336,-95.276812,32,12.5,9.0,14.1
+AUS,Austin Bergstrom International Airport,"Austin, TX",30.197535,-97.662015,58,12.1,3.6,14.1
+SMF,Sacramento International Airport,"Sacramento, CA",38.6954,-121.591003,43,4.7,1.0,12.5

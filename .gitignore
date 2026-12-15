@@ -1,0 +1,15 @@
+# Large data (re-create from BTS; see README)
+On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_1/
+data/flights_2024_01.csv
+data/lookups/ourairports_airports.csv
+data/processed/
+models/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+spark-warehouse/
+metastore_db/
+derby.log

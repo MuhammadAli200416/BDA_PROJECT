@@ -1,0 +1,2 @@
+scheduled_flights,completed,cancelled,diverted,pct_delayed_15,avg_arr_delay_min,pct_cancelled
+5000,4790,188.0,22.0,22.67,9.75,3.76

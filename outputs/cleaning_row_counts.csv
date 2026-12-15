@@ -1,0 +1,9 @@
+step,rows
+1. sampled,5000
+2. after duplicate removal,5000
+3. after missing key fields removed,5000
+4. after invalid scheduled times removed,5000
+   cancelled (separated),188
+   diverted (separated),22
+5. completed flights,4790
+6. clean completed flights (missing/impossible actual times removed),4790

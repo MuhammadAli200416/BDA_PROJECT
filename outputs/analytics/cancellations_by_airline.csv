@@ -1,0 +1,16 @@
+AirlineName,scheduled,cancelled,pct_cancelled
+Alaska Airlines,167,25.0,14.97
+United Airlines,552,45.0,8.15
+PSA Airlines,129,7.0,5.43
+Endeavor Air,168,9.0,5.36
+Envoy Air,169,8.0,4.73
+SkyWest Airlines,529,23.0,4.35
+Southwest Airlines,1026,35.0,3.41
+Republic Airways,190,6.0,3.16
+JetBlue Airways,193,6.0,3.11
+American Airlines,775,16.0,2.06
+Spirit Airlines,170,3.0,1.76
+Allegiant Air,76,1.0,1.32
+Frontier Airlines,128,1.0,0.78
+Delta Air Lines,674,3.0,0.45
+Hawaiian Airlines,54,0.0,0.0

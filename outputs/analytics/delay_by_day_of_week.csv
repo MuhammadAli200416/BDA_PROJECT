@@ -1,0 +1,8 @@
+DayOfWeek,DayName,flights,pct_delayed,avg_arr_delay
+1,Monday,800,21.9,13.8
+2,Tuesday,697,26.5,14.5
+3,Wednesday,760,19.7,3.6
+4,Thursday,650,14.3,0.3
+5,Friday,692,29.2,16.8
+6,Saturday,559,22.9,10.9
+7,Sunday,632,24.2,7.7

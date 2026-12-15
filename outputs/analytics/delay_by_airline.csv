@@ -1,0 +1,16 @@
+AirlineName,code,flights,pct_delayed,avg_arr_delay,avg_delay_when_late,avg_dep_delay
+JetBlue Airways,B6,187,30.5,10.8,69.4,15.4
+Spirit Airlines,NK,167,28.1,11.7,67.0,17.3
+American Airlines,AA,753,27.5,16.1,84.8,19.8
+Endeavor Air,9E,159,27.0,10.6,77.1,15.6
+Alaska Airlines,AS,138,26.8,10.3,65.4,15.5
+Envoy Air,MQ,158,24.7,9.8,64.1,12.2
+PSA Airlines,OH,122,24.6,18.8,119.6,24.9
+Frontier Airlines,F9,126,23.8,10.9,89.4,16.3
+Southwest Airlines,WN,991,21.6,6.5,56.0,12.3
+United Airlines,UA,506,21.5,13.3,101.7,19.5
+SkyWest Airlines,OO,504,21.2,12.7,98.4,16.8
+Delta Air Lines,DL,667,17.2,3.7,76.4,10.4
+Republic Airways,YX,183,16.9,-0.3,73.4,6.1
+Hawaiian Airlines,HA,54,16.7,4.4,39.1,5.0
+Allegiant Air,G4,75,14.7,2.3,102.8,9.6

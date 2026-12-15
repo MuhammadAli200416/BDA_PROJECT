@@ -1,0 +1,46 @@
+Dest,DestAirportName,arrivals,pct_delayed,avg_arr_delay,avg_taxi_in
+RDU,Raleigh-Durham International Airport,37,48.6,19.8,9.5
+SFO,San Francisco International Airport,89,41.6,17.3,6.6
+FLL,Fort Lauderdale Hollywood International Airport,81,34.6,16.0,9.2
+MIA,Miami International Airport,85,34.1,14.6,10.2
+DFW,Dallas Fort Worth International Airport,215,32.6,32.1,13.4
+MDW,Chicago Midway International Airport,47,31.9,8.0,6.1
+DCA,Ronald Reagan Washington National Airport,79,31.6,34.7,7.7
+BWI,Baltimore/Washington International Thurgood Marshall Airport,53,30.2,11.7,7.0
+CMH,John Glenn Columbus International Airport,37,29.7,18.3,6.4
+MSY,Louis Armstrong New Orleans International Airport,34,29.4,21.5,6.1
+MCO,Orlando International Airport,126,28.6,12.3,11.5
+SJC,Mineta San Jose International Airport,33,27.3,8.0,4.2
+IAD,Washington Dulles International Airport,30,26.7,6.1,7.4
+DTW,Detroit Metropolitan Wayne County Airport,83,25.3,16.7,12.1
+HNL,Daniel K. Inouye International Airport,45,24.4,8.8,9.2
+STL,St. Louis Lambert International Airport,45,24.4,5.7,5.6
+LGA,LaGuardia Airport,100,24.0,0.3,7.4
+AUS,Austin Bergstrom International Airport,63,23.8,15.2,7.8
+ORD,Chicago O'Hare International Airport,176,22.7,14.5,15.5
+SEA,Seattle–Tacoma International Airport,119,22.7,10.2,10.8
+TPA,Tampa International Airport,58,22.4,16.6,4.6
+SNA,John Wayne Orange County International Airport,36,22.2,5.8,5.3
+LAS,Harry Reid International Airport,131,21.4,3.3,6.5
+CLT,Charlotte Douglas International Airport,136,21.3,10.3,10.6
+MCI,Kansas City International Airport,34,20.6,4.6,6.4
+BOS,Boston Logan International Airport,88,20.5,9.8,8.3
+EWR,Newark Liberty International Airport,79,20.3,13.1,10.1
+RSW,Southwest Florida International Airport,30,20.0,3.9,6.4
+IND,Indianapolis International Airport,30,20.0,0.6,6.6
+MSP,Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field,97,19.6,8.7,6.9
+JFK,John F. Kennedy International Airport,96,18.8,3.3,11.1
+PBI,Palm Beach International Airport,33,18.2,-3.5,4.9
+LAX,Los Angeles International Airport,132,18.2,7.1,9.9
+ATL,Hartsfield Jackson Atlanta International Airport,241,17.8,3.9,9.5
+SLC,Salt Lake City International Airport,81,17.3,5.2,7.2
+PHL,Philadelphia International Airport,53,17.0,21.7,7.0
+IAH,George Bush Intercontinental Airport,72,16.7,5.8,8.8
+HOU,William P. Hobby Airport,42,16.7,1.4,5.5
+PHX,Phoenix Sky Harbor International Airport,136,16.2,-3.5,7.1
+DEN,Denver International Airport,197,16.2,4.3,9.0
+DAL,Dallas Love Field,50,16.0,-1.1,6.0
+SAN,San Diego International Airport,59,11.9,0.2,4.9
+BNA,Nashville International Airport,68,11.8,-6.9,7.7
+SMF,Sacramento International Airport,44,9.1,-2.3,5.0
+OAK,Oakland San Francisco Bay Airport,32,6.3,-7.0,5.3

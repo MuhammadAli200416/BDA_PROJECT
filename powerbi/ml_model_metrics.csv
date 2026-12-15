@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1,auc,tp,fp,tn,fn,cv_auc,train_seconds,best_params
+Logistic Regression,0.649,0.157,0.368,0.221,0.555,57.0,305.0,689.0,98.0,0.69,102.4,"{""elasticNetParam"": 0.5, ""maxIter"": 100, ""regParam"": 0.01}"
+Random Forest,0.715,0.155,0.252,0.192,0.543,39.0,212.0,782.0,116.0,0.704,94.5,"{""maxDepth"": 8, ""numTrees"": 200}"
+Gradient-Boosted Trees,0.643,0.128,0.284,0.177,0.511,44.0,299.0,695.0,111.0,0.706,224.6,"{""maxDepth"": 3, ""maxIter"": 60, ""stepSize"": 0.1}"
+Baseline (always on time),0.865,0.0,0.0,0.0,0.5,,,,,,,

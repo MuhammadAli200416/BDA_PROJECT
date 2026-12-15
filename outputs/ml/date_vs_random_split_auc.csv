@@ -1,0 +1,4 @@
+model,date_split_test_auc,random_split_test_auc
+Logistic Regression,0.555,0.708
+Random Forest,0.543,0.734
+Gradient-Boosted Trees,0.511,0.748

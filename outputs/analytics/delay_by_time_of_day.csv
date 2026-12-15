@@ -1,0 +1,5 @@
+TimeOfDay,flights,pct_delayed,avg_arr_delay
+Night (0-5),147,8.8,-4.1
+Morning (6-11),1869,18.3,5.5
+Afternoon (12-17),1771,25.9,12.2
+Evening (18-23),1003,27.2,15.4

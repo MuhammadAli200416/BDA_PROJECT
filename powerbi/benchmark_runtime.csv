@@ -1,0 +1,4 @@
+task,pandas_s,spark_s,spark_slower_x,rows
+Cleaning + features,0.0329,0.6859,20.9,5000
+Aggregation (3 group-bys),0.0851,1.065,12.5,5000
+Random Forest train + score,0.2931,7.4962,25.6,5000
