@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "dcDonut",
+  "position": {
+    "x": 340,
+    "y": 20,
+    "z": 1,
+    "width": 450,
+    "height": 330,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "donutChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_delay_causes"
+                    }
+                  },
+                  "Property": "Cause"
+                }
+              },
+              "queryRef": "fact_delay_causes.Cause",
+              "nativeQueryRef": "Cause"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_delay_causes"
+                    }
+                  },
+                  "Property": "Total Delay Minutes"
+                }
+              },
+              "queryRef": "fact_delay_causes.Total Delay Minutes",
+              "nativeQueryRef": "Total Delay Minutes"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Share of delay minutes by cause'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

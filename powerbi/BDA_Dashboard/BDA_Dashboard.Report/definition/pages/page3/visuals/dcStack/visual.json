@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "dcStack",
+  "position": {
+    "x": 340,
+    "y": 360,
+    "z": 3,
+    "width": 920,
+    "height": 350,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "hundredPercentStackedBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_airline"
+                    }
+                  },
+                  "Property": "AirlineName"
+                }
+              },
+              "queryRef": "dim_airline.AirlineName",
+              "nativeQueryRef": "AirlineName"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_delay_causes"
+                    }
+                  },
+                  "Property": "Cause"
+                }
+              },
+              "queryRef": "fact_delay_causes.Cause",
+              "nativeQueryRef": "Cause"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_delay_causes"
+                    }
+                  },
+                  "Property": "Total Delay Minutes"
+                }
+              },
+              "queryRef": "fact_delay_causes.Total Delay Minutes",
+              "nativeQueryRef": "Total Delay Minutes"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Delay causes by airline'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

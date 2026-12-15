@@ -1,0 +1,118 @@
+table ml_model_metrics
+	lineageTag: 1b14918f-1729-5e09-ad12-d10d710a543b
+
+	column model
+		dataType: string
+		lineageTag: 6ea5d44b-6bc7-5d83-80c2-905afc10c4b2
+		summarizeBy: none
+		sourceColumn: model
+
+		annotation SummarizationSetBy = Automatic
+
+	column accuracy
+		dataType: double
+		lineageTag: 15e295eb-807e-56a7-af0d-30b4cb0daaa3
+		summarizeBy: sum
+		sourceColumn: accuracy
+
+		annotation SummarizationSetBy = Automatic
+
+	column precision
+		dataType: double
+		lineageTag: ef182ff5-5a66-5ba1-8003-11e6e42e3a44
+		summarizeBy: sum
+		sourceColumn: precision
+
+		annotation SummarizationSetBy = Automatic
+
+	column recall
+		dataType: double
+		lineageTag: 14d23eb3-6197-532d-b64b-06a8e8c78a4d
+		summarizeBy: sum
+		sourceColumn: recall
+
+		annotation SummarizationSetBy = Automatic
+
+	column f1
+		dataType: double
+		lineageTag: be690e4d-cabd-5b51-a0c3-3a733affbef7
+		summarizeBy: sum
+		sourceColumn: f1
+
+		annotation SummarizationSetBy = Automatic
+
+	column auc
+		dataType: double
+		lineageTag: ef611cd9-330f-592f-a27f-aed109f5d084
+		summarizeBy: sum
+		sourceColumn: auc
+
+		annotation SummarizationSetBy = Automatic
+
+	column tp
+		dataType: double
+		lineageTag: f5c36cfc-a32f-504f-94c3-1a328e00765b
+		summarizeBy: sum
+		sourceColumn: tp
+
+		annotation SummarizationSetBy = Automatic
+
+	column fp
+		dataType: double
+		lineageTag: d324eace-5025-59a1-8769-821f1f79ec36
+		summarizeBy: sum
+		sourceColumn: fp
+
+		annotation SummarizationSetBy = Automatic
+
+	column tn
+		dataType: double
+		lineageTag: 11da2e41-6f1f-5803-bb8b-a2c1b0a5df5d
+		summarizeBy: sum
+		sourceColumn: tn
+
+		annotation SummarizationSetBy = Automatic
+
+	column fn
+		dataType: double
+		lineageTag: 6e56d9d4-7ceb-5dbb-93b9-f1b2032830ce
+		summarizeBy: sum
+		sourceColumn: fn
+
+		annotation SummarizationSetBy = Automatic
+
+	column cv_auc
+		dataType: double
+		lineageTag: c8518d4f-af44-5da9-8917-bd09e8abc989
+		summarizeBy: sum
+		sourceColumn: cv_auc
+
+		annotation SummarizationSetBy = Automatic
+
+	column train_seconds
+		dataType: double
+		lineageTag: 3bad7630-f1cc-5e2e-94b0-d056016cd81c
+		summarizeBy: sum
+		sourceColumn: train_seconds
+
+		annotation SummarizationSetBy = Automatic
+
+	column best_params
+		dataType: string
+		lineageTag: 524cce75-e60d-5d4b-bdd5-52bc02f9e512
+		summarizeBy: none
+		sourceColumn: best_params
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ml_model_metrics = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "ml_model_metrics.csv"), [Delimiter = ",", Columns = 13, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"model", type text}, {"accuracy", type number}, {"precision", type number}, {"recall", type number}, {"f1", type number}, {"auc", type number}, {"tp", type number}, {"fp", type number}, {"tn", type number}, {"fn", type number}, {"cv_auc", type number}, {"train_seconds", type number}, {"best_params", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

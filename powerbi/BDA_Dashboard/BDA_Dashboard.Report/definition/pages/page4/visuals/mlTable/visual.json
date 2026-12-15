@@ -1,0 +1,188 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "mlTable",
+  "position": {
+    "x": 20,
+    "y": 360,
+    "z": 4,
+    "width": 760,
+    "height": 350,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ml_model_metrics"
+                    }
+                  },
+                  "Property": "model"
+                }
+              },
+              "queryRef": "ml_model_metrics.model",
+              "nativeQueryRef": "model"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "ml_model_metrics"
+                        }
+                      },
+                      "Property": "tp"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(ml_model_metrics.tp)",
+              "nativeQueryRef": "tp"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "ml_model_metrics"
+                        }
+                      },
+                      "Property": "fp"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(ml_model_metrics.fp)",
+              "nativeQueryRef": "fp"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "ml_model_metrics"
+                        }
+                      },
+                      "Property": "tn"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(ml_model_metrics.tn)",
+              "nativeQueryRef": "tn"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "ml_model_metrics"
+                        }
+                      },
+                      "Property": "fn"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(ml_model_metrics.fn)",
+              "nativeQueryRef": "fn"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "ml_model_metrics"
+                        }
+                      },
+                      "Property": "cv_auc"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(ml_model_metrics.cv_auc)",
+              "nativeQueryRef": "cv_auc"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "ml_model_metrics"
+                        }
+                      },
+                      "Property": "train_seconds"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(ml_model_metrics.train_seconds)",
+              "nativeQueryRef": "train_seconds"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ml_model_metrics"
+                    }
+                  },
+                  "Property": "best_params"
+                }
+              },
+              "queryRef": "ml_model_metrics.best_params",
+              "nativeQueryRef": "best_params"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Confusion counts, cross-validation AUC and tuned parameters'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+table agg_heatmap_day_hour
+	lineageTag: 8d51b6c3-bd9e-5c2d-8baa-4fd0f7b87fdf
+
+	column DayOfWeek
+		dataType: int64
+		formatString: 0
+		lineageTag: 05a121e4-3c9f-567d-9b84-96a2d80f143b
+		summarizeBy: none
+		sourceColumn: DayOfWeek
+
+		annotation SummarizationSetBy = Automatic
+
+	column DayName
+		dataType: string
+		lineageTag: 47903274-cf16-5c8e-8989-c93b60e8e10a
+		summarizeBy: none
+		sourceColumn: DayName
+		sortByColumn: DayOfWeek
+
+		annotation SummarizationSetBy = Automatic
+
+	column DepHour
+		dataType: int64
+		formatString: 0
+		lineageTag: eabeb434-4afb-5c23-bc12-e85fd07221bb
+		summarizeBy: none
+		sourceColumn: DepHour
+
+		annotation SummarizationSetBy = Automatic
+
+	column flights
+		dataType: int64
+		formatString: 0
+		lineageTag: 9fe4b095-17a5-5b33-8f97-11b92ab5083c
+		summarizeBy: sum
+		sourceColumn: flights
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_delayed
+		dataType: double
+		lineageTag: b772c3f0-d6b4-531c-be60-dac95949ec29
+		summarizeBy: sum
+		sourceColumn: pct_delayed
+
+		annotation SummarizationSetBy = Automatic
+
+	partition agg_heatmap_day_hour = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "agg_heatmap_day_hour.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"DayOfWeek", Int64.Type}, {"DayName", type text}, {"DepHour", Int64.Type}, {"flights", Int64.Type}, {"pct_delayed", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

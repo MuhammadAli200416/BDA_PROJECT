@@ -1,0 +1,98 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "bmScores",
+  "position": {
+    "x": 20,
+    "y": 390,
+    "z": 3,
+    "width": 500,
+    "height": 200,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "benchmark_model_scores"
+                    }
+                  },
+                  "Property": "stack"
+                }
+              },
+              "queryRef": "benchmark_model_scores.stack",
+              "nativeQueryRef": "stack"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "benchmark_model_scores"
+                        }
+                      },
+                      "Property": "auc"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(benchmark_model_scores.auc)",
+              "nativeQueryRef": "auc"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "benchmark_model_scores"
+                        }
+                      },
+                      "Property": "f1"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(benchmark_model_scores.f1)",
+              "nativeQueryRef": "f1"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Same Random Forest in both stacks'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

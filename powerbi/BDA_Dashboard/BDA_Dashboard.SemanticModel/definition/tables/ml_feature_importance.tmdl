@@ -1,0 +1,54 @@
+table ml_feature_importance
+	lineageTag: c3424f59-c9a5-51d5-9bb1-2cbcb8e90ce1
+
+	column model
+		dataType: string
+		lineageTag: 6f8f8b73-3c01-5522-9c8f-513eedfb0596
+		summarizeBy: none
+		sourceColumn: model
+
+		annotation SummarizationSetBy = Automatic
+
+	column feature
+		dataType: string
+		lineageTag: 3f5f9ab3-57b4-5455-80c4-4dc229814c3f
+		summarizeBy: none
+		sourceColumn: feature
+
+		annotation SummarizationSetBy = Automatic
+
+	column importance
+		dataType: double
+		lineageTag: 74b1fcd8-23f5-5dfc-bcd4-400012360c82
+		summarizeBy: sum
+		sourceColumn: importance
+
+		annotation SummarizationSetBy = Automatic
+
+	column signed_value
+		dataType: double
+		lineageTag: 39897159-8653-50ef-abaf-7333203fc5e5
+		summarizeBy: sum
+		sourceColumn: signed_value
+
+		annotation SummarizationSetBy = Automatic
+
+	column importance_norm
+		dataType: double
+		lineageTag: 638c6a0b-ded1-59bd-9484-4a42c44e6b65
+		summarizeBy: sum
+		sourceColumn: importance_norm
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ml_feature_importance = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "ml_feature_importance.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"model", type text}, {"feature", type text}, {"importance", type number}, {"signed_value", type number}, {"importance_norm", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

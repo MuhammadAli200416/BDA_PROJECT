@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "wwApt",
+  "position": {
+    "x": 800,
+    "y": 280,
+    "z": 3,
+    "width": 460,
+    "height": 230,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_airport"
+                    }
+                  },
+                  "Property": "AirportCode"
+                }
+              },
+              "queryRef": "dim_airport.AirportCode",
+              "nativeQueryRef": "AirportCode"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_flights"
+                    }
+                  },
+                  "Property": "Delay Rate % (30+ flights)"
+                }
+              },
+              "queryRef": "fact_flights.Delay Rate % (30+ flights)",
+              "nativeQueryRef": "Delay Rate % (30+ flights"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_flights"
+                  }
+                },
+                "Property": "Delay Rate % (30+ flights)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Most delayed origin airports (30+ departures)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

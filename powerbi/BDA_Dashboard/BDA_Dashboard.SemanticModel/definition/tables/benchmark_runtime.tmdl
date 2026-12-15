@@ -1,0 +1,55 @@
+table benchmark_runtime
+	lineageTag: f4c3ebcb-7f95-503f-a1c6-c4aa7c7c44b2
+
+	column task
+		dataType: string
+		lineageTag: 036391d8-6b1b-5bd7-b3e5-bac8b2a26d42
+		summarizeBy: none
+		sourceColumn: task
+
+		annotation SummarizationSetBy = Automatic
+
+	column pandas_s
+		dataType: double
+		lineageTag: a245a687-2b4d-5d7d-a7f3-2fc88068ee81
+		summarizeBy: sum
+		sourceColumn: pandas_s
+
+		annotation SummarizationSetBy = Automatic
+
+	column spark_s
+		dataType: double
+		lineageTag: ccfd0541-091a-5028-8ab8-9de17d04c7a2
+		summarizeBy: sum
+		sourceColumn: spark_s
+
+		annotation SummarizationSetBy = Automatic
+
+	column spark_slower_x
+		dataType: double
+		lineageTag: b3dabd7d-848d-58c9-a9a2-c536dfefc6e4
+		summarizeBy: sum
+		sourceColumn: spark_slower_x
+
+		annotation SummarizationSetBy = Automatic
+
+	column rows
+		dataType: int64
+		formatString: 0
+		lineageTag: af5339d0-6e27-5d7d-83f2-7ed251ba8ac0
+		summarizeBy: sum
+		sourceColumn: rows
+
+		annotation SummarizationSetBy = Automatic
+
+	partition benchmark_runtime = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "benchmark_runtime.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"task", type text}, {"pandas_s", type number}, {"spark_s", type number}, {"spark_slower_x", type number}, {"rows", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

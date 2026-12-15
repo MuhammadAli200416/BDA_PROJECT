@@ -1,0 +1,30 @@
+table dim_airline
+	lineageTag: d4195cd6-b874-53cd-83c8-7aefa82fba88
+
+	column Reporting_Airline
+		dataType: string
+		lineageTag: 7b698edb-a3be-5c7e-9006-444d981421f2
+		summarizeBy: none
+		sourceColumn: Reporting_Airline
+
+		annotation SummarizationSetBy = Automatic
+
+	column AirlineName
+		dataType: string
+		lineageTag: 17f4803d-2d39-550c-9c8e-ef2d697a262d
+		summarizeBy: none
+		sourceColumn: AirlineName
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_airline = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_airline.csv"), [Delimiter = ",", Columns = 2, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Reporting_Airline", type text}, {"AirlineName", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

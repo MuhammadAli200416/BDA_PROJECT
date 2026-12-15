@@ -1,0 +1,288 @@
+table fact_flights
+	lineageTag: 5b27ac63-1829-59e2-b18e-3c934d416532
+
+	measure Flights = COUNTROWS(fact_flights)
+		formatString: #,0
+		lineageTag: d7990174-3c11-5b33-accc-17b4ee763a7d
+
+	measure 'Completed Flights' = CALCULATE([Flights], fact_flights[FlightStatus] = "Completed")
+		formatString: #,0
+		lineageTag: 000887d0-6fc9-52d7-8a57-934a71f712fd
+
+	measure 'Delayed Flights' = CALCULATE([Flights], fact_flights[Delayed] = 1)
+		formatString: #,0
+		lineageTag: acf78796-a01f-5033-b7fb-a051de210115
+
+	measure 'Delay Rate %' = DIVIDE([Delayed Flights], [Completed Flights])
+		formatString: 0.0%
+		lineageTag: 1864140f-5463-561a-852f-2d2ec9a9250a
+
+	measure 'Avg Arrival Delay (min)' = CALCULATE(AVERAGE(fact_flights[ArrDelay]), fact_flights[FlightStatus] = "Completed")
+		formatString: 0.0
+		lineageTag: 08d8614f-0726-5960-814b-2db97218a6bb
+
+	measure 'Cancelled Flights' = CALCULATE([Flights], fact_flights[FlightStatus] = "Cancelled")
+		formatString: #,0
+		lineageTag: daeccd92-7e85-5e85-a7a9-20de8abde5dd
+
+	measure 'Cancellation Rate %' = DIVIDE([Cancelled Flights], [Flights])
+		formatString: 0.0%
+		lineageTag: 6a97c9bc-7f75-5f47-b824-a9a49fd3cf90
+
+	measure 'Delay Rate % (30+ flights)' = IF([Completed Flights] >= 30, [Delay Rate %])
+		formatString: 0.0%
+		lineageTag: 89c35386-a2a0-581d-9429-8da22ea1a271
+
+	measure 'Delay Rate % (8+ flights)' = IF([Completed Flights] >= 8, [Delay Rate %])
+		formatString: 0.0%
+		lineageTag: 27591abd-df44-57e1-85be-386c2203fc87
+
+	column FlightKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 56846952-4bed-5166-b49f-b3019b80bb24
+		summarizeBy: none
+		sourceColumn: FlightKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column FlightDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 1c2000af-f6d4-583e-aff2-e753e2ffeead
+		summarizeBy: none
+		sourceColumn: FlightDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column Reporting_Airline
+		dataType: string
+		lineageTag: bf25e464-02f7-5105-9342-da27385d005a
+		summarizeBy: none
+		sourceColumn: Reporting_Airline
+
+		annotation SummarizationSetBy = Automatic
+
+	column Flight_Number_Reporting_Airline
+		dataType: string
+		lineageTag: 3790242d-873c-535c-b2b4-e6a699cfad4f
+		summarizeBy: none
+		sourceColumn: Flight_Number_Reporting_Airline
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tail_Number
+		dataType: string
+		lineageTag: 8001d4df-2800-5140-8b97-fe3b62c40319
+		summarizeBy: none
+		sourceColumn: Tail_Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column Origin
+		dataType: string
+		lineageTag: 48df0e2d-408e-5874-805e-87b549380af8
+		summarizeBy: none
+		sourceColumn: Origin
+
+		annotation SummarizationSetBy = Automatic
+
+	column Dest
+		dataType: string
+		lineageTag: 4955e802-2217-5f09-856e-7b566b9fc89b
+		summarizeBy: none
+		sourceColumn: Dest
+
+		annotation SummarizationSetBy = Automatic
+
+	column Route
+		dataType: string
+		lineageTag: 3ca0e2b2-63ce-5f7f-a0a1-e6027e3714b8
+		summarizeBy: none
+		sourceColumn: Route
+
+		annotation SummarizationSetBy = Automatic
+
+	column CRSDepTime
+		dataType: int64
+		formatString: 0
+		lineageTag: f4dfc196-d641-565e-9a98-c762afe107af
+		summarizeBy: none
+		sourceColumn: CRSDepTime
+
+		annotation SummarizationSetBy = Automatic
+
+	column CRSArrTime
+		dataType: int64
+		formatString: 0
+		lineageTag: 04537a8a-3d31-5e81-b20a-83b2b4aee93c
+		summarizeBy: none
+		sourceColumn: CRSArrTime
+
+		annotation SummarizationSetBy = Automatic
+
+	column DepHour
+		dataType: int64
+		formatString: 0
+		lineageTag: 68b7254f-9d1d-5e89-9db0-dabce8e5343a
+		summarizeBy: none
+		sourceColumn: DepHour
+
+		annotation SummarizationSetBy = Automatic
+
+	column ArrHour
+		dataType: int64
+		formatString: 0
+		lineageTag: 628f4c24-7e7e-56f9-b69f-565b57b40a09
+		summarizeBy: none
+		sourceColumn: ArrHour
+
+		annotation SummarizationSetBy = Automatic
+
+	column TimeOfDay
+		dataType: string
+		lineageTag: 2b2ac121-c055-5f27-86ce-a48b537ec6f0
+		summarizeBy: none
+		sourceColumn: TimeOfDay
+
+		annotation SummarizationSetBy = Automatic
+
+	column Distance
+		dataType: double
+		lineageTag: 8a3e698d-e95a-5896-82c9-e0f76996b933
+		summarizeBy: sum
+		sourceColumn: Distance
+
+		annotation SummarizationSetBy = Automatic
+
+	column DistanceBand
+		dataType: string
+		lineageTag: 1bfa4ef1-d559-5451-8bc9-66c66962289e
+		summarizeBy: none
+		sourceColumn: DistanceBand
+
+		annotation SummarizationSetBy = Automatic
+
+	column CRSElapsedTime
+		dataType: double
+		lineageTag: f38bcf2c-6aed-5fe5-9436-a8990a4e62bd
+		summarizeBy: sum
+		sourceColumn: CRSElapsedTime
+
+		annotation SummarizationSetBy = Automatic
+
+	column FlightStatus
+		dataType: string
+		lineageTag: f4d1c2ac-febc-53a6-a953-13ca780416c4
+		summarizeBy: none
+		sourceColumn: FlightStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column CancellationReason
+		dataType: string
+		lineageTag: ba46e171-6db5-5a30-a20f-78374d40c825
+		summarizeBy: none
+		sourceColumn: CancellationReason
+
+		annotation SummarizationSetBy = Automatic
+
+	column DepDelay
+		dataType: double
+		lineageTag: ab119bba-891a-55a2-a7b5-6e23c51f5810
+		summarizeBy: sum
+		sourceColumn: DepDelay
+
+		annotation SummarizationSetBy = Automatic
+
+	column ArrDelay
+		dataType: double
+		lineageTag: 4807da1b-adf1-558f-9250-71b5bf78fae7
+		summarizeBy: sum
+		sourceColumn: ArrDelay
+
+		annotation SummarizationSetBy = Automatic
+
+	column Delayed
+		dataType: double
+		lineageTag: 0c54e35d-06c5-5069-9a0f-bc637f2b102e
+		summarizeBy: sum
+		sourceColumn: Delayed
+
+		annotation SummarizationSetBy = Automatic
+
+	column TaxiOut
+		dataType: double
+		lineageTag: 38ec9284-53ef-5ba1-9116-291fd3ac4cd9
+		summarizeBy: sum
+		sourceColumn: TaxiOut
+
+		annotation SummarizationSetBy = Automatic
+
+	column TaxiIn
+		dataType: double
+		lineageTag: ec2c5dbb-7f16-59bb-b146-31c7bd85362b
+		summarizeBy: sum
+		sourceColumn: TaxiIn
+
+		annotation SummarizationSetBy = Automatic
+
+	column ActualElapsedTime
+		dataType: double
+		lineageTag: f988c245-c029-5118-92f0-ef9d5ea82aa3
+		summarizeBy: sum
+		sourceColumn: ActualElapsedTime
+
+		annotation SummarizationSetBy = Automatic
+
+	column CarrierDelay
+		dataType: double
+		lineageTag: 1e64b49c-dc65-5a86-99f2-72ece0972e12
+		summarizeBy: sum
+		sourceColumn: CarrierDelay
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeatherDelay
+		dataType: double
+		lineageTag: 920476f4-e353-5a0e-91b3-981943001a06
+		summarizeBy: sum
+		sourceColumn: WeatherDelay
+
+		annotation SummarizationSetBy = Automatic
+
+	column NASDelay
+		dataType: double
+		lineageTag: 906e211f-c229-5982-a87d-f2e4cc2ac896
+		summarizeBy: sum
+		sourceColumn: NASDelay
+
+		annotation SummarizationSetBy = Automatic
+
+	column SecurityDelay
+		dataType: double
+		lineageTag: 4aa19568-71cf-576c-a49e-620537e56dd8
+		summarizeBy: sum
+		sourceColumn: SecurityDelay
+
+		annotation SummarizationSetBy = Automatic
+
+	column LateAircraftDelay
+		dataType: double
+		lineageTag: bca02ef0-8ee7-501f-9b60-cf594625f487
+		summarizeBy: sum
+		sourceColumn: LateAircraftDelay
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_flights = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_flights.csv"), [Delimiter = ",", Columns = 29, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"FlightKey", Int64.Type}, {"FlightDate", type date}, {"Reporting_Airline", type text}, {"Flight_Number_Reporting_Airline", type text}, {"Tail_Number", type text}, {"Origin", type text}, {"Dest", type text}, {"Route", type text}, {"CRSDepTime", Int64.Type}, {"CRSArrTime", Int64.Type}, {"DepHour", Int64.Type}, {"ArrHour", Int64.Type}, {"TimeOfDay", type text}, {"Distance", type number}, {"DistanceBand", type text}, {"CRSElapsedTime", type number}, {"FlightStatus", type text}, {"CancellationReason", type text}, {"DepDelay", type number}, {"ArrDelay", type number}, {"Delayed", type number}, {"TaxiOut", type number}, {"TaxiIn", type number}, {"ActualElapsedTime", type number}, {"CarrierDelay", type number}, {"WeatherDelay", type number}, {"NASDelay", type number}, {"SecurityDelay", type number}, {"LateAircraftDelay", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

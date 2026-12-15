@@ -1,0 +1,20 @@
+relationship 583ebb8c-4de4-5946-8d6a-0403f7a2511b
+	fromColumn: fact_flights.Reporting_Airline
+	toColumn: dim_airline.Reporting_Airline
+
+relationship 67b5d761-ae45-53f0-a87e-0d0e915fba22
+	fromColumn: fact_flights.Origin
+	toColumn: dim_airport.AirportCode
+
+relationship a027663e-2ddf-5955-bf07-384560ec840e
+	isActive: false
+	fromColumn: fact_flights.Dest
+	toColumn: dim_airport.AirportCode
+
+relationship e9151509-68a6-57df-bed7-ee7130456377
+	fromColumn: fact_flights.FlightDate
+	toColumn: dim_date.FlightDate
+
+relationship 286688f6-eb80-5253-9028-04e0c98b9089
+	fromColumn: fact_delay_causes.FlightKey
+	toColumn: fact_flights.FlightKey

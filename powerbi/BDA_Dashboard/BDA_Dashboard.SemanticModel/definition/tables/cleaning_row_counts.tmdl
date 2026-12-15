@@ -1,0 +1,31 @@
+table cleaning_row_counts
+	lineageTag: f0749be7-b53d-542d-8e9e-98db469321ad
+
+	column step
+		dataType: string
+		lineageTag: 3efa7b9a-c80f-5a9e-b4fb-05c2b677de5c
+		summarizeBy: none
+		sourceColumn: step
+
+		annotation SummarizationSetBy = Automatic
+
+	column rows
+		dataType: int64
+		formatString: 0
+		lineageTag: f3115aa3-1e41-5154-ba0d-927022a6b65f
+		summarizeBy: sum
+		sourceColumn: rows
+
+		annotation SummarizationSetBy = Automatic
+
+	partition cleaning_row_counts = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "cleaning_row_counts.csv"), [Delimiter = ",", Columns = 2, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"step", type text}, {"rows", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

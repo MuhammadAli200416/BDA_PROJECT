@@ -11,6 +11,7 @@
 | `03_mllib_delay_prediction.ipynb` | 3: LR, RF, GBT with CV, class weights, date split | `outputs/ml/*.csv`, `models/best_delay_model` |
 | `04_spark_vs_pandas_benchmark.ipynb` | 2: Spark vs pandas / scikit-learn at 5k | `outputs/benchmark_*.csv` |
 | `05_powerbi_export.ipynb` | 4: star schema for Power BI | `powerbi/*.csv` + `powerbi/POWERBI_GUIDE.md` |
+| `python tools/build_pbip.py` | 4: Power BI Project (model, measures, 5 pages) | `powerbi/BDA_Dashboard/BDA_Dashboard.pbip` |
 
 Each `.ipynb` has a matching `.py` source with the same cells. Shared paths and the Spark session are in `common.py`.
 Module 1 takes about 8 minutes (it reads and sorts the full 547k-row month to sample); the ML notebook about 8 minutes.

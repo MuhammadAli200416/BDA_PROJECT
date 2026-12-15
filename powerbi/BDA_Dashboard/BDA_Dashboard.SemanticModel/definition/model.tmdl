@@ -1,0 +1,25 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+	annotation PBI_QueryOrder = ["DataFolder", "fact_flights", "fact_delay_causes", "dim_airline", "dim_airport", "dim_date", "agg_heatmap_day_hour", "agg_delay_causes", "ml_model_metrics", "ml_feature_importance", "ml_test_predictions", "benchmark_runtime", "benchmark_model_scores", "cleaning_row_counts"]
+
+	annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table fact_flights
+ref table fact_delay_causes
+ref table dim_airline
+ref table dim_airport
+ref table dim_date
+ref table agg_heatmap_day_hour
+ref table agg_delay_causes
+ref table ml_model_metrics
+ref table ml_feature_importance
+ref table ml_test_predictions
+ref table benchmark_runtime
+ref table benchmark_model_scores
+ref table cleaning_row_counts

@@ -1,0 +1,43 @@
+table fact_delay_causes
+	lineageTag: cc1c147d-d305-522f-b385-9f5c5473816c
+
+	measure 'Total Delay Minutes' = SUM(fact_delay_causes[DelayMinutes])
+		formatString: #,0
+		lineageTag: a588fcf1-1cff-50dd-b6f0-de6752412426
+
+	column FlightKey
+		dataType: int64
+		formatString: 0
+		lineageTag: cb40f0de-b00f-5157-bd46-b3f363e978f4
+		summarizeBy: none
+		sourceColumn: FlightKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cause
+		dataType: string
+		lineageTag: 107e91ce-4e2d-51ce-9562-084defe2b21a
+		summarizeBy: none
+		sourceColumn: Cause
+
+		annotation SummarizationSetBy = Automatic
+
+	column DelayMinutes
+		dataType: double
+		lineageTag: 197bd3a0-69ce-5e32-8206-1d6608713f4d
+		summarizeBy: sum
+		sourceColumn: DelayMinutes
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_delay_causes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_delay_causes.csv"), [Delimiter = ",", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"FlightKey", Int64.Type}, {"Cause", type text}, {"DelayMinutes", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

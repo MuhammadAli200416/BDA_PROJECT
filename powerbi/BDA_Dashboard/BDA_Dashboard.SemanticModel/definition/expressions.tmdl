@@ -1,0 +1,4 @@
+expression DataFolder = "D:\PROJECTS\BDA_PROJECT\powerbi\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: a10b00e1-11be-52dc-bde8-0ade040d1864
+
+	annotation PBI_ResultType = Text

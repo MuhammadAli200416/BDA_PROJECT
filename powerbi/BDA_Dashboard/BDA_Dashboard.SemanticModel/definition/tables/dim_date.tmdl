@@ -1,0 +1,92 @@
+table dim_date
+	lineageTag: 75760f39-91c9-5a66-ac87-fcbd0131c9ca
+
+	column FlightDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: ef8c1924-519f-5793-b4d2-9f3e1b735c21
+		summarizeBy: none
+		sourceColumn: FlightDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column DayOfMonth
+		dataType: int64
+		formatString: 0
+		lineageTag: c33cc671-6670-5751-8289-0a3da3c898c0
+		summarizeBy: none
+		sourceColumn: DayOfMonth
+
+		annotation SummarizationSetBy = Automatic
+
+	column DayName
+		dataType: string
+		lineageTag: 27cb8aee-6830-5310-96de-722ea56e7fcf
+		summarizeBy: none
+		sourceColumn: DayName
+		sortByColumn: DayOfWeek
+
+		annotation SummarizationSetBy = Automatic
+
+	column DayOfWeek
+		dataType: int64
+		formatString: 0
+		lineageTag: e5d86b1b-59cc-5eab-a056-6ea23385b4b4
+		summarizeBy: none
+		sourceColumn: DayOfWeek
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsWeekend
+		dataType: int64
+		formatString: 0
+		lineageTag: c847de0d-06bd-5287-837c-c9a8766c425b
+		summarizeBy: none
+		sourceColumn: IsWeekend
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsHoliday
+		dataType: int64
+		formatString: 0
+		lineageTag: eaa2a763-77a2-5569-83bc-26cb25ba5269
+		summarizeBy: none
+		sourceColumn: IsHoliday
+
+		annotation SummarizationSetBy = Automatic
+
+	column Holiday
+		dataType: string
+		lineageTag: 3c3e46b6-2bb1-50d6-9ac4-f567bc45d3a8
+		summarizeBy: none
+		sourceColumn: Holiday
+
+		annotation SummarizationSetBy = Automatic
+
+	column Week
+		dataType: string
+		lineageTag: dd35c45f-e390-5f0e-8454-9fc22d4f675b
+		summarizeBy: none
+		sourceColumn: Week
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModelSet
+		dataType: string
+		lineageTag: 444b9c24-9c5e-586f-a434-04c1f7d81bf5
+		summarizeBy: none
+		sourceColumn: ModelSet
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_date.csv"), [Delimiter = ",", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"FlightDate", type date}, {"DayOfMonth", Int64.Type}, {"DayName", type text}, {"DayOfWeek", Int64.Type}, {"IsWeekend", Int64.Type}, {"IsHoliday", Int64.Type}, {"Holiday", type text}, {"Week", type text}, {"ModelSet", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

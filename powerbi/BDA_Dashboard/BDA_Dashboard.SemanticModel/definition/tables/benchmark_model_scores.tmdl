@@ -1,0 +1,38 @@
+table benchmark_model_scores
+	lineageTag: 09a121f3-3c57-5838-a8f8-c9097a85cd17
+
+	column stack
+		dataType: string
+		lineageTag: aac86b02-66f9-5a12-a8e5-1f2f66c5cef1
+		summarizeBy: none
+		sourceColumn: stack
+
+		annotation SummarizationSetBy = Automatic
+
+	column auc
+		dataType: double
+		lineageTag: c24d48f0-99c5-5d47-9da6-7d5236360f21
+		summarizeBy: sum
+		sourceColumn: auc
+
+		annotation SummarizationSetBy = Automatic
+
+	column f1
+		dataType: double
+		lineageTag: 6d3643dc-a41f-5f93-838a-736209496791
+		summarizeBy: sum
+		sourceColumn: f1
+
+		annotation SummarizationSetBy = Automatic
+
+	partition benchmark_model_scores = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "benchmark_model_scores.csv"), [Delimiter = ",", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"stack", type text}, {"auc", type number}, {"f1", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "bmX",
+  "position": {
+    "x": 800,
+    "y": 20,
+    "z": 2,
+    "width": 460,
+    "height": 350,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "benchmark_runtime"
+                    }
+                  },
+                  "Property": "task"
+                }
+              },
+              "queryRef": "benchmark_runtime.task",
+              "nativeQueryRef": "task"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "benchmark_runtime"
+                        }
+                      },
+                      "Property": "spark_slower_x"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(benchmark_runtime.spark_slower_x)",
+              "nativeQueryRef": "spark_slower_x"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'How many times slower Spark is at 5k'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

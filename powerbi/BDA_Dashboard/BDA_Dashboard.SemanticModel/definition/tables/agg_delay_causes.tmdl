@@ -1,0 +1,38 @@
+table agg_delay_causes
+	lineageTag: 02fce4ca-c912-57db-ae03-3623c992e97f
+
+	column cause
+		dataType: string
+		lineageTag: 6403246b-dbc5-5dea-8cf6-be8e568787b3
+		summarizeBy: none
+		sourceColumn: cause
+
+		annotation SummarizationSetBy = Automatic
+
+	column delay_minutes
+		dataType: double
+		lineageTag: 208639f3-0d7d-50a7-b43e-3c760b8ac827
+		summarizeBy: sum
+		sourceColumn: delay_minutes
+
+		annotation SummarizationSetBy = Automatic
+
+	column share_pct
+		dataType: double
+		lineageTag: 35b0edfa-654a-54bf-9413-b5b4009e032e
+		summarizeBy: sum
+		sourceColumn: share_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	partition agg_delay_causes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "agg_delay_causes.csv"), [Delimiter = ",", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"cause", type text}, {"delay_minutes", type number}, {"share_pct", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

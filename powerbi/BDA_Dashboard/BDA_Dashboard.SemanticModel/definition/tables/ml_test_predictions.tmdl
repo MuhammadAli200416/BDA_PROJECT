@@ -1,0 +1,98 @@
+table ml_test_predictions
+	lineageTag: d366e040-3ea2-506f-87e5-b9f1b64cc199
+
+	column FlightDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: e799e65c-9a4c-5bfc-9867-18c0fd20dfef
+		summarizeBy: none
+		sourceColumn: FlightDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column Reporting_Airline
+		dataType: string
+		lineageTag: 2e2d2be7-2ee8-5478-a020-2dbb095fdea7
+		summarizeBy: none
+		sourceColumn: Reporting_Airline
+
+		annotation SummarizationSetBy = Automatic
+
+	column Flight_Number_Reporting_Airline
+		dataType: string
+		lineageTag: aba670f1-5c17-5b9c-b074-b508975bb302
+		summarizeBy: none
+		sourceColumn: Flight_Number_Reporting_Airline
+
+		annotation SummarizationSetBy = Automatic
+
+	column Origin
+		dataType: string
+		lineageTag: 038a5a87-b22e-51c8-908f-adfde274acc2
+		summarizeBy: none
+		sourceColumn: Origin
+
+		annotation SummarizationSetBy = Automatic
+
+	column Dest
+		dataType: string
+		lineageTag: 6068ba2b-781e-56d1-bc27-db5926dba3fd
+		summarizeBy: none
+		sourceColumn: Dest
+
+		annotation SummarizationSetBy = Automatic
+
+	column CRSDepTime
+		dataType: int64
+		formatString: 0
+		lineageTag: 18fa36c3-b45c-5d5d-9bf5-54beaac42f07
+		summarizeBy: none
+		sourceColumn: CRSDepTime
+
+		annotation SummarizationSetBy = Automatic
+
+	column Delayed
+		dataType: int64
+		formatString: 0
+		lineageTag: a41ca434-ba6c-5770-8fec-025c512a283b
+		summarizeBy: sum
+		sourceColumn: Delayed
+
+		annotation SummarizationSetBy = Automatic
+
+	column Predicted
+		dataType: int64
+		formatString: 0
+		lineageTag: fb7c5caa-08e6-5894-bce7-848048c5e486
+		summarizeBy: sum
+		sourceColumn: Predicted
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProbDelayed
+		dataType: double
+		lineageTag: 631f67c1-f205-5c46-9946-f90c6ec2588f
+		summarizeBy: sum
+		sourceColumn: ProbDelayed
+
+		annotation SummarizationSetBy = Automatic
+
+	column Model
+		dataType: string
+		lineageTag: 6fa9807d-f835-5c7d-8d22-5bf778fb89ce
+		summarizeBy: none
+		sourceColumn: Model
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ml_test_predictions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "ml_test_predictions.csv"), [Delimiter = ",", Columns = 10, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"FlightDate", type date}, {"Reporting_Airline", type text}, {"Flight_Number_Reporting_Airline", type text}, {"Origin", type text}, {"Dest", type text}, {"CRSDepTime", Int64.Type}, {"Delayed", Int64.Type}, {"Predicted", Int64.Type}, {"ProbDelayed", type number}, {"Model", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

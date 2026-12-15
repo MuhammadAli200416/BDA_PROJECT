@@ -1,0 +1,82 @@
+table dim_airport
+	lineageTag: f6e10317-d792-557f-a4fe-aefb8c35c6d4
+
+	column AirportCode
+		dataType: string
+		lineageTag: 9ab94e5c-6568-52f2-8a38-346ed85a7d92
+		summarizeBy: none
+		sourceColumn: AirportCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column AirportID
+		dataType: string
+		lineageTag: 0212b595-c6f7-53ec-859b-f7b2974cbe4d
+		summarizeBy: none
+		sourceColumn: AirportID
+
+		annotation SummarizationSetBy = Automatic
+
+	column CityName
+		dataType: string
+		lineageTag: ed5bf265-c1ab-591c-9785-1a5f75f687ea
+		summarizeBy: none
+		sourceColumn: CityName
+		dataCategory: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column State
+		dataType: string
+		lineageTag: 78f21bf2-94eb-56fb-ad34-ccb058ceb671
+		summarizeBy: none
+		sourceColumn: State
+
+		annotation SummarizationSetBy = Automatic
+
+	column StateName
+		dataType: string
+		lineageTag: 1f622243-d8fa-5961-b7c7-3f0c1e13c557
+		summarizeBy: none
+		sourceColumn: StateName
+		dataCategory: StateOrProvince
+
+		annotation SummarizationSetBy = Automatic
+
+	column AirportName
+		dataType: string
+		lineageTag: 00bd8a24-4f74-5596-860e-c1b0af8dfeb5
+		summarizeBy: none
+		sourceColumn: AirportName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Latitude
+		dataType: double
+		lineageTag: 3cb780cc-c0c6-58f7-9e92-c192d3878243
+		summarizeBy: none
+		sourceColumn: Latitude
+		dataCategory: Latitude
+
+		annotation SummarizationSetBy = Automatic
+
+	column Longitude
+		dataType: double
+		lineageTag: 37deb3d0-98a3-50f9-a79b-34f28132a1b7
+		summarizeBy: none
+		sourceColumn: Longitude
+		dataCategory: Longitude
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_airport = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_airport.csv"), [Delimiter = ",", Columns = 8, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"AirportCode", type text}, {"AirportID", type text}, {"CityName", type text}, {"State", type text}, {"StateName", type text}, {"AirportName", type text}, {"Latitude", type number}, {"Longitude", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

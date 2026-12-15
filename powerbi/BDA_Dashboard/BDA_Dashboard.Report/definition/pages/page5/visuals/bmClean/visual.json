@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "bmClean",
+  "position": {
+    "x": 540,
+    "y": 390,
+    "z": 4,
+    "width": 720,
+    "height": 320,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cleaning_row_counts"
+                    }
+                  },
+                  "Property": "step"
+                }
+              },
+              "queryRef": "cleaning_row_counts.step",
+              "nativeQueryRef": "step"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "cleaning_row_counts"
+                        }
+                      },
+                      "Property": "rows"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(cleaning_row_counts.rows)",
+              "nativeQueryRef": "rows"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cleaning: row counts'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

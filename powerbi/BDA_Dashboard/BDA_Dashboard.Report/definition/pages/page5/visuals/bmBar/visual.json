@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "bmBar",
+  "position": {
+    "x": 20,
+    "y": 20,
+    "z": 1,
+    "width": 760,
+    "height": 350,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "benchmark_runtime"
+                    }
+                  },
+                  "Property": "task"
+                }
+              },
+              "queryRef": "benchmark_runtime.task",
+              "nativeQueryRef": "task"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "benchmark_runtime"
+                        }
+                      },
+                      "Property": "pandas_s"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(benchmark_runtime.pandas_s)",
+              "nativeQueryRef": "pandas_s"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "benchmark_runtime"
+                        }
+                      },
+                      "Property": "spark_s"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(benchmark_runtime.spark_s)",
+              "nativeQueryRef": "spark_s"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Median runtime in seconds, 5,000 flights'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
