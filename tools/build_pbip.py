@@ -173,7 +173,8 @@ def agg(t, c, fn=0):  # 0 = Sum
 def proj(field):
     if "Aggregation" in field:
         inner = field["Aggregation"]["Expression"]["Column"]
-        ref = f"Sum({inner['Expression']['SourceRef']['Entity']}.{inner['Property']})"
+        fn = {0: "Sum", 1: "Avg"}[field["Aggregation"]["Function"]]
+        ref = f"{fn}({inner['Expression']['SourceRef']['Entity']}.{inner['Property']})"
     else:
         k = next(iter(field))
         ref = f"{field[k]['Expression']['SourceRef']['Entity']}.{field[k]['Property']}"
@@ -196,6 +197,8 @@ def visual(name, vtype, x, y, w, h, roles, title=None, sort=None, objects=None, 
     if sort:
         field, direction = sort
         v["query"]["sortDefinition"] = {"sort": [{"field": field, "direction": direction}], "isDefaultSort": False}
+    if vtype == "tableEx":  # totals row would add up unrelated rows (rates, counts per step)
+        objects = {**(objects or {}), "total": [{"properties": {"totals": lit(False)}}]}
     if objects:
         v["objects"] = objects
     if title:
@@ -245,8 +248,8 @@ def pages():
                {"Rows": [col("dim_date", "DayName")], "Columns": [col(F, "DepHour")], "Values": [meas(F, "Delay Rate %")]},
                "Delay heatmap: day of week x scheduled departure hour", objects=heat_objects(), z=1),
         visual("wwMap", "map", 340, 280, 450, 430,
-               {"Category": [col("dim_airport", "AirportCode")], "X": [col("dim_airport", "Longitude")],
-                "Y": [col("dim_airport", "Latitude")], "Size": [meas(F, "Flights")], "Tooltips": [meas(F, "Delay Rate %")]},
+               {"Category": [col("dim_airport", "AirportCode")], "X": [agg("dim_airport", "Longitude", 1)],
+                "Y": [agg("dim_airport", "Latitude", 1)], "Size": [meas(F, "Flights")], "Tooltips": [meas(F, "Delay Rate %")]},
                "Airports (bubble size = sampled departures)", z=2),
         visual("wwApt", "clusteredBarChart", 800, 280, 460, 230,
                {"Category": [col("dim_airport", "AirportCode")], "Y": [meas(F, "Delay Rate % (30+ flights)")]},
