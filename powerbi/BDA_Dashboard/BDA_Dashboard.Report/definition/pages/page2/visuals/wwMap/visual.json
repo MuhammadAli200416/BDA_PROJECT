@@ -35,16 +35,21 @@
           "projections": [
             {
               "field": {
-                "Column": {
+                "Aggregation": {
                   "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_airport"
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dim_airport"
+                        }
+                      },
+                      "Property": "Longitude"
                     }
                   },
-                  "Property": "Longitude"
+                  "Function": 1
                 }
               },
-              "queryRef": "dim_airport.Longitude",
+              "queryRef": "Avg(dim_airport.Longitude)",
               "nativeQueryRef": "Longitude"
             }
           ]
@@ -53,16 +58,21 @@
           "projections": [
             {
               "field": {
-                "Column": {
+                "Aggregation": {
                   "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_airport"
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dim_airport"
+                        }
+                      },
+                      "Property": "Latitude"
                     }
                   },
-                  "Property": "Latitude"
+                  "Function": 1
                 }
               },
-              "queryRef": "dim_airport.Latitude",
+              "queryRef": "Avg(dim_airport.Latitude)",
               "nativeQueryRef": "Latitude"
             }
           ]
